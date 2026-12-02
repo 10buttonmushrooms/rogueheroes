@@ -1,0 +1,1611 @@
+{
+ "Penelopea": {
+  "description": "Little known fact: When she takes off the cape and mask, she goes by the name Penelopea.",
+  "superpowers": [
+   {
+    "id": 25,
+    "name": "Precision Blast",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow",
+     "Smarty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Peashooter"
+    ],
+    "text": "Attack for 5 damage in the middle lane.",
+    "flavor": "Green Shadow&#x27;s approach is right down the middle.",
+    "signature": true
+   },
+   {
+    "id": 135,
+    "name": "Big Chill",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "<b>Freeze</b> a Zombie.<br>Draw a card.",
+    "flavor": "Discerning Plants agree: Zombies are best served on ice.",
+    "signature": false
+   },
+   {
+    "id": 136,
+    "name": "Whirlwind",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "<b>Bounce</b> a random Zombie.",
+    "flavor": "There&#x27;s no place like home. There&#x27;s no place like home.",
+    "signature": false
+   },
+   {
+    "id": 42,
+    "name": "Embiggen",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+    "flavor": "Livin&#x27; large, oh yeah.",
+    "signature": false
+   }
+  ]
+ },
+ "NightCap": {
+  "description": "He&#x27;s a fun guy.",
+  "superpowers": [
+   {
+    "id": 261,
+    "name": "Mush-Boom",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom",
+     "Smarty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Mushroom"
+    ],
+    "text": "Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Poison Mushroom with <b>Anti-Hero 2</b>.<br>Do 2 damage to a Zombie there.",
+    "flavor": "Night cap and his mushroom friends are not to be truffled with.",
+    "signature": true
+   },
+   {
+    "id": 295,
+    "name": "More Spore",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Mushroom"
+    ],
+    "text": "Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Button Mushroom in a lane of your choice. Then another appears in a random lane.",
+    "flavor": "One good mushroom deserves another.",
+    "signature": false
+   },
+   {
+    "id": 136,
+    "name": "Whirlwind",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "<b>Bounce</b> a random Zombie.",
+    "flavor": "There&#x27;s no place like home. There&#x27;s no place like home.",
+    "signature": false
+   },
+   {
+    "id": 37,
+    "name": "Storm Front",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Plants get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+    "flavor": "Bad for your picnic. Good for your Plants.",
+    "signature": false
+   }
+  ]
+ },
+ "Chomper": {
+  "description": "She flosses after every meal and still, Zombie Breath is a real problem.",
+  "superpowers": [
+   {
+    "id": 263,
+    "name": "Devour",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow",
+     "Solar"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Flytrap"
+    ],
+    "text": "Destroy a Zombie with the lowest Health.",
+    "flavor": "Chompzilla enjoys eating Zombies whole. She does not enjoy the indigestion that follows.",
+    "signature": true
+   },
+   {
+    "id": 44,
+    "name": "Holo-Flora",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Draw two cards.",
+    "flavor": "You got Plants!",
+    "signature": false
+   },
+   {
+    "id": 155,
+    "name": "Geyser",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Heal your Hero and all Plants for 4.",
+    "flavor": "H2Oh no you didn&#x27;t!",
+    "signature": false
+   },
+   {
+    "id": 48,
+    "name": "Scorched Earth",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Zombies on the Ground get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+    "flavor": "Unfortunately the Zombies were all out of SPF 9000.",
+    "signature": false
+   }
+  ]
+ },
+ "Spudow": {
+  "description": "Always tries to keep his head in tough situations. Always loses it.",
+  "superpowers": [
+   {
+    "id": 289,
+    "name": "Tater Toss",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom",
+     "Guardian"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "Make a <span class=\"st\">1 Health</span> Health Hothead that says &quot;<b>Team-Up</b>. When destroyed: Do 6 damage to a Zombie here.&quot;",
+    "flavor": "Spudow is one tranquil tuber. Still, sometimes he loses his head.",
+    "signature": true
+   },
+   {
+    "id": 86,
+    "name": "Bubble Up",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Move a Plant. It gets <span class=\"st\">+4 Health</span> and <b>Team-Up</b>.",
+    "flavor": "Who doesn&#x27;t like bubbles? Zombies...that&#x27;s who.",
+    "signature": false
+   },
+   {
+    "id": 37,
+    "name": "Storm Front",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Plants get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+    "flavor": "Bad for your picnic. Good for your Plants.",
+    "signature": false
+   },
+   {
+    "id": 38,
+    "name": "Meteor Strike",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Do 3 damage to a Zombie.",
+    "flavor": "You would think this would be especially effective against Zombies riding dinosaurs...",
+    "signature": false
+   }
+  ]
+ },
+ "Sunflower": {
+  "description": "When she&#x27;s on fire, she&#x27;s on FIRE. And so are the Zombies.",
+  "superpowers": [
+   {
+    "id": 75,
+    "name": "Sunburn",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom",
+     "Solar"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Flower"
+    ],
+    "text": "Do 2 damage.<br>You get <span class=\"st\">+1 Sun</span> for the rest of the game.",
+    "flavor": "Solar Flare never met a sunscreen strong enough to stop her.",
+    "signature": true
+   },
+   {
+    "id": 47,
+    "name": "Weed Whack",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "A Zombie gets <span class=\"st\">-2 Strength</span>/<span class=\"st\">-2 Health</span>.",
+    "flavor": "Good for weeding out Zombies.",
+    "signature": false
+   },
+   {
+    "id": 295,
+    "name": "More Spore",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Mushroom"
+    ],
+    "text": "Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Button Mushroom in a lane of your choice. Then another appears in a random lane.",
+    "flavor": "One good mushroom deserves another.",
+    "signature": false
+   },
+   {
+    "id": 48,
+    "name": "Scorched Earth",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Zombies on the Ground get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+    "flavor": "Unfortunately the Zombies were all out of SPF 9000.",
+    "signature": false
+   }
+  ]
+ },
+ "WallKnight": {
+  "description": "He&#x27;s a great guy - he just sometimes has a hard time coming out of his shell.",
+  "superpowers": [
+   {
+    "id": 72,
+    "name": "Uncrackable",
+    "faction": "Plants",
+    "classes": [
+     "Guardian",
+     "Solar"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Nut"
+    ],
+    "text": "Your Hero can&#x27;t be hurt this turn.<br>Draw a card.",
+    "flavor": "Wall-Knight laughs, &quot;A thousand broken nutcrackers tell the story.",
+    "signature": true
+   },
+   {
+    "id": 155,
+    "name": "Geyser",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Heal your Hero and all Plants for 4.",
+    "flavor": "H2Oh no you didn&#x27;t!",
+    "signature": false
+   },
+   {
+    "id": 96,
+    "name": "Nut Signal",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Nut"
+    ],
+    "text": "Make a <b>Wall-Nut</b>.<br>Draw a card.",
+    "flavor": "Call on Wall-Nut any time. His schedule is wide open.",
+    "signature": false
+   },
+   {
+    "id": 86,
+    "name": "Bubble Up",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Move a Plant. It gets <span class=\"st\">+4 Health</span> and <b>Team-Up</b>.",
+    "flavor": "Who doesn&#x27;t like bubbles? Zombies...that&#x27;s who.",
+    "signature": false
+   }
+  ]
+ },
+ "Citron": {
+  "description": "Wanted to be a poet, but couldn&#x27;t find anything that rhymed with orange.",
+  "superpowers": [
+   {
+    "id": 341,
+    "name": "Peel Shield",
+    "faction": "Plants",
+    "classes": [
+     "Guardian",
+     "Smarty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Fruit"
+    ],
+    "text": "Plants can&#x27;t be hurt this turn.<br>Draw a card.",
+    "flavor": "Orange you glad Citron is here to protect you?",
+    "signature": true
+   },
+   {
+    "id": 146,
+    "name": "Transmogrify",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Transform a Zombie into a random Zombie that costs <span class=\"st\">1 Brains</span>.",
+    "flavor": "It&#x27;s a life-changing experience. Actually, it&#x27;s an everything-changing experience.",
+    "signature": false
+   },
+   {
+    "id": 96,
+    "name": "Nut Signal",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Nut"
+    ],
+    "text": "Make a <b>Wall-Nut</b>.<br>Draw a card.",
+    "flavor": "Call on Wall-Nut any time. His schedule is wide open.",
+    "signature": false
+   },
+   {
+    "id": 305,
+    "name": "Root Wall",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "A Plant gets <span class=\"st\">+2 Health</span> and can&#x27;t be hurt this turn.",
+    "flavor": "A good way to root for the Plants.",
+    "signature": false
+   }
+  ]
+ },
+ "Grass_Knuckles": {
+  "description": "He&#x27;s the best at what he does... and what he does is punching!",
+  "superpowers": [
+   {
+    "id": 188,
+    "name": "Power Pummel",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow",
+     "Guardian"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Leafy"
+    ],
+    "text": "Attack each Zombie on the Ground for 2 damage.",
+    "flavor": "Knuckle sandwiches for all my enemies!",
+    "signature": true
+   },
+   {
+    "id": 44,
+    "name": "Holo-Flora",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Draw two cards.",
+    "flavor": "You got Plants!",
+    "signature": false
+   },
+   {
+    "id": 283,
+    "name": "Time to Shine",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant does a Bonus Attack.",
+    "flavor": "Makes you feel all warm, glowy, and like kickin&#x27; Zombie butt.",
+    "signature": false
+   },
+   {
+    "id": 305,
+    "name": "Root Wall",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "A Plant gets <span class=\"st\">+2 Health</span> and can&#x27;t be hurt this turn.",
+    "flavor": "A good way to root for the Plants.",
+    "signature": false
+   }
+  ]
+ },
+ "Scortchwood": {
+  "description": "If you want to see him blow his top, try calling him &quot;Stumpy&quot;.\\nGo on. Try it.",
+  "superpowers": [
+   {
+    "id": 73,
+    "name": "Blazing Bark",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom",
+     "Mega-Grow"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Tree"
+    ],
+    "text": "A Plant gets <span class=\"st\">+4 Strength</span>.",
+    "flavor": "Captain Combustible knows how to light a fire under his teammates.",
+    "signature": true
+   },
+   {
+    "id": 38,
+    "name": "Meteor Strike",
+    "faction": "Plants",
+    "classes": [
+     "Kabloom"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Do 3 damage to a Zombie.",
+    "flavor": "You would think this would be especially effective against Zombies riding dinosaurs...",
+    "signature": false
+   },
+   {
+    "id": 42,
+    "name": "Embiggen",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+    "flavor": "Livin&#x27; large, oh yeah.",
+    "signature": false
+   },
+   {
+    "id": 283,
+    "name": "Time to Shine",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant does a Bonus Attack.",
+    "flavor": "Makes you feel all warm, glowy, and like kickin&#x27; Zombie butt.",
+    "signature": false
+   }
+  ]
+ },
+ "Rose": {
+  "description": "Refuses to be nerfed.",
+  "superpowers": [
+   {
+    "id": 262,
+    "name": "Goatify",
+    "faction": "Plants",
+    "classes": [
+     "Smarty",
+     "Solar"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Flower"
+    ],
+    "text": "Transform a Zombie with the highest Strength into a <b>Goat</b>.",
+    "flavor": "Rose turns Zombies into goats because... GOATS!",
+    "signature": true
+   },
+   {
+    "id": 146,
+    "name": "Transmogrify",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Transform a Zombie into a random Zombie that costs <span class=\"st\">1 Brains</span>.",
+    "flavor": "It&#x27;s a life-changing experience. Actually, it&#x27;s an everything-changing experience.",
+    "signature": false
+   },
+   {
+    "id": 135,
+    "name": "Big Chill",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "<b>Freeze</b> a Zombie.<br>Draw a card.",
+    "flavor": "Discerning Plants agree: Zombies are best served on ice.",
+    "signature": false
+   },
+   {
+    "id": 47,
+    "name": "Weed Whack",
+    "faction": "Plants",
+    "classes": [
+     "Solar"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "A Zombie gets <span class=\"st\">-2 Strength</span>/<span class=\"st\">-2 Health</span>.",
+    "flavor": "Good for weeding out Zombies.",
+    "signature": false
+   }
+  ]
+ },
+ "BetaCarrotina": {
+  "description": "As leader of the Plant-etary Guard, she&#x27;s ready to root out Zombies wherever they crop up.",
+  "superpowers": [
+   {
+    "id": 572,
+    "name": "Genetic Amplification",
+    "faction": "Plants",
+    "classes": [
+     "Guardian",
+     "Smarty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "<b>Conjure</b> a Plant that costs <span class=\"st\">2 Sun</span>. It gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+1 Health</span>, <b>Amphibious</b>, and <b>Team-Up</b>.",
+    "flavor": "The modifications are controversial, sure. But the results are hard to argue with.",
+    "signature": true
+   },
+   {
+    "id": 573,
+    "name": "Ensign Uproot",
+    "faction": "Plants",
+    "classes": [
+     "Guardian"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "<b>Amphibious</b><br><b>When played:</b> Move another Plant or Zombie.",
+    "flavor": "His mighty tractor beam is straight off the farm and out of this world.",
+    "attack": 2,
+    "health": 1,
+    "signature": false
+   },
+   {
+    "id": 574,
+    "name": "Lieutenant Carrotron",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Root"
+    ],
+    "text": "<b>Team-Up</b><br><b>When played:</b> <b>Conjure</b> a Root.",
+    "flavor": "Beta-Carrotina knows she can always count on him to get to the root of the problem.",
+    "attack": 2,
+    "health": 1,
+    "signature": false
+   },
+   {
+    "id": 575,
+    "name": "Lightspeed Seed",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Seed"
+    ],
+    "text": "<b>Conjure</b> two Tricks. They cost <span class=\"st\">1 Sun</span> less.",
+    "flavor": "Make the jump to light seed.",
+    "signature": false
+   }
+  ]
+ },
+ "ShadowWeed": {
+  "description": "Only Plant to photosynthesize by moonlight.",
+  "superpowers": [
+   {
+    "id": 913,
+    "name": "Overgrowth",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow",
+     "Smarty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>. Zombies here and next door get <span class=\"st\">-2 Strength</span>.",
+    "flavor": "Yesterday, it was growing by 2 feet. Now it&#x27;s a yard.",
+    "signature": true
+   },
+   {
+    "id": 575,
+    "name": "Lightspeed Seed",
+    "faction": "Plants",
+    "classes": [
+     "Smarty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Seed"
+    ],
+    "text": "<b>Conjure</b> two Tricks. They cost <span class=\"st\">1 Sun</span> less.",
+    "flavor": "Make the jump to light seed.",
+    "signature": false
+   },
+   {
+    "id": 44,
+    "name": "Holo-Flora",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Draw two cards.",
+    "flavor": "You got Plants!",
+    "signature": false
+   },
+   {
+    "id": 283,
+    "name": "Time to Shine",
+    "faction": "Plants",
+    "classes": [
+     "Mega-Grow"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Plant does a Bonus Attack.",
+    "flavor": "Makes you feel all warm, glowy, and like kickin&#x27; Zombie butt.",
+    "signature": false
+   }
+  ]
+ },
+ "Cyborg": {
+  "description": "He enjoys keeping his bolts tight and his screws loose.",
+  "superpowers": [
+   {
+    "id": 74,
+    "name": "Shrink Ray",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy",
+     "Hearty"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Science"
+    ],
+    "text": "A Plant gets <span class=\"st\">-3 Strength</span>.<br>Draw a card.",
+    "flavor": "Rustbolt gets a kick out of belittling Plants.",
+    "signature": true
+   },
+   {
+    "id": 56,
+    "name": "Heroic Health",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Heal your Hero for 6.",
+    "flavor": "A healthy Hero is a happy Hero.",
+    "signature": false
+   },
+   {
+    "id": 172,
+    "name": "Cut Down to Size",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Destroy a Plant that has <span class=\"st\">5 Strength</span> or more.",
+    "flavor": "The tallest blade of grass is the first to get cut. Braaainz!&quot; - Ancient Zombie Proverb",
+    "signature": false
+   },
+   {
+    "id": 55,
+    "name": "Rock Wall",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+5 Health</span>.",
+    "flavor": "Better than a wall of scissors, but worse than a wall of paper.",
+    "signature": false
+   }
+  ]
+ },
+ "Professor": {
+  "description": "His countless years of research revealed that E=MCraaazy!",
+  "superpowers": [
+   {
+    "id": 264,
+    "name": "Eureka",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy",
+     "Crazy"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Mustache",
+     "Science"
+    ],
+    "text": "<b>Conjure</b> any three cards.",
+    "flavor": "Professor Brainstorm&#x27;s ideas are brilliant... totally random, but brilliant.",
+    "signature": true
+   },
+   {
+    "id": 301,
+    "name": "Summoning",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Make a random Zombie that costs <span class=\"st\">2 Brains</span> or less.",
+    "flavor": "It&#x27;s like a blind date... but with Zombies... and fighting.",
+    "signature": false
+   },
+   {
+    "id": 319,
+    "name": "Telepathy",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Draw two cards.",
+    "flavor": "You&#x27;re thinking of a number between 1 and braaaaains.",
+    "signature": false
+   },
+   {
+    "id": 236,
+    "name": "Dance Off",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Dancing"
+    ],
+    "text": "Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Backup Dancer in a lane of your choice. Then another appears in a random lane.",
+    "flavor": "You put your right foot in! No, wait, you might need that.",
+    "signature": false
+   }
+  ]
+ },
+ "Gargantuar": {
+  "description": "The Smash enjoys...SMASHING!",
+  "superpowers": [
+   {
+    "id": 26,
+    "name": "Slammin' Smackdown",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty",
+     "Beastly"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Gargantuar"
+    ],
+    "text": "Destroy a Plant with <span class=\"st\">4 Strength</span> or less.",
+    "flavor": "The Smash&#x27;s wrestling moves are real, all right. Too real. Just ask any Plant.",
+    "signature": true
+   },
+   {
+    "id": 56,
+    "name": "Heroic Health",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Heal your Hero for 6.",
+    "flavor": "A healthy Hero is a happy Hero.",
+    "signature": false
+   },
+   {
+    "id": 219,
+    "name": "Possessed",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+2 Health</span> and <b>Frenzy</b>.",
+    "flavor": "There&#x27;s nothing like a good possession to perk a Zombie up.",
+    "signature": false
+   },
+   {
+    "id": 63,
+    "name": "Galvanize",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+    "flavor": "To protect and serve... brains.",
+    "signature": false
+   }
+  ]
+ },
+ "Impfinity": {
+  "description": "He believes good things come in small packages. And in threes.",
+  "superpowers": [
+   {
+    "id": 291,
+    "name": "Triple Threat",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky",
+     "Crazy"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Imp"
+    ],
+    "text": "Make two <span class=\"st\">2 Strength</span>/<span class=\"st\">1 Health</span> Impfinity Clones with <b>Amphibious</b> in random lanes.",
+    "flavor": "That&#x27;s how you get Imps.",
+    "signature": true
+   },
+   {
+    "id": 245,
+    "name": "Super Stench",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Zombies get <b>Deadly</b>.<br>Draw a card.",
+    "flavor": "That&#x27;s the smell of victory!",
+    "signature": false
+   },
+   {
+    "id": 258,
+    "name": "In-Crypted",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie hides in a <b>Gravestone</b>.<br>Draw a card.",
+    "flavor": "Requires eight characters, one upper case, a number, and the letter Z.",
+    "signature": false
+   },
+   {
+    "id": 69,
+    "name": "Brute Strength",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+3 Strength</span>.",
+    "flavor": "Is there any other kind?",
+    "signature": false
+   }
+  ]
+ },
+ "CptBrainz": {
+  "description": "His most heroic quality is his hairstyle.",
+  "superpowers": [
+   {
+    "id": 27,
+    "name": "Carried Away",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy",
+     "Sneaky"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Party"
+    ],
+    "text": "Move a Zombie. It gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>. Then it does a Bonus Attack.",
+    "flavor": "It&#x27;s just Super Brainz&#x27; way of sharing the wonder of flight with his fellow Zombies.",
+    "signature": true
+   },
+   {
+    "id": 319,
+    "name": "Telepathy",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Draw two cards.",
+    "flavor": "You&#x27;re thinking of a number between 1 and braaaaains.",
+    "signature": false
+   },
+   {
+    "id": 172,
+    "name": "Cut Down to Size",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Destroy a Plant that has <span class=\"st\">5 Strength</span> or more.",
+    "flavor": "The tallest blade of grass is the first to get cut. Braaainz!&quot; - Ancient Zombie Proverb",
+    "signature": false
+   },
+   {
+    "id": 245,
+    "name": "Super Stench",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Zombies get <b>Deadly</b>.<br>Draw a card.",
+    "flavor": "That&#x27;s the smell of victory!",
+    "signature": false
+   }
+  ]
+ },
+ "Disco": {
+  "description": "They say that disco is dead, but he&#x27;s down with the dead.",
+  "superpowers": [
+   {
+    "id": 267,
+    "name": "Stayin' Alive",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly",
+     "Crazy"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Dancing"
+    ],
+    "text": "Do 3 damage to a Plant.<br>Heal your Hero for 3.",
+    "flavor": "For Electric Boogaloo, &quot;alive&quot; is a relative term.",
+    "signature": true
+   },
+   {
+    "id": 236,
+    "name": "Dance Off",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Dancing"
+    ],
+    "text": "Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Backup Dancer in a lane of your choice. Then another appears in a random lane.",
+    "flavor": "You put your right foot in! No, wait, you might need that.",
+    "signature": false
+   },
+   {
+    "id": 185,
+    "name": "Evaporate",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Destroy a damaged Plant.<br>Draw a card.",
+    "flavor": "Did you know that Plants are 62 percent water? Well, not any more.",
+    "signature": false
+   },
+   {
+    "id": 68,
+    "name": "Electrobolt",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Do 3 damage to a Plant.",
+    "flavor": "Ever get zapped with static electricity? It&#x27;s like that, times a bazillion.",
+    "signature": false
+   }
+  ]
+ },
+ "BrainFreeze": {
+  "description": "Loves ice cream, snowstorms, and brains...not necessarily in that order.",
+  "superpowers": [
+   {
+    "id": 269,
+    "name": "Frozen Tundra",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky",
+     "Beastly"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Pet",
+     "Monster"
+    ],
+    "text": "<b>Freeze</b> all Plants.",
+    "flavor": "Brain Freeze has a knack for making Plants chill out.",
+    "signature": true
+   },
+   {
+    "id": 246,
+    "name": "Dolphinado",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Pet"
+    ],
+    "text": "<b>Bounce</b> a random Plant.",
+    "flavor": "Weather report calls for afternoon tornados with a 75% chance of sea mammals.",
+    "signature": false
+   },
+   {
+    "id": 210,
+    "name": "Acid Rain",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Plants on the Ground get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+    "flavor": "Strong enough to destroy a Plant, but pH-balanced for a Zombie.",
+    "signature": false
+   },
+   {
+    "id": 63,
+    "name": "Galvanize",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+    "flavor": "To protect and serve... brains.",
+    "signature": false
+   }
+  ]
+ },
+ "Witch": {
+  "description": "Yes, she&#x27;s a Zombie AND a witch. She believes death is too short to limit oneself.",
+  "superpowers": [
+   {
+    "id": 329,
+    "name": "Witch's Familiar",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy",
+     "Beastly"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Pet"
+    ],
+    "text": "Make <b>Zom-Bats</b>.",
+    "flavor": "Immorticia was cleaning out her belfry when, lo and behold, she found bats in there.",
+    "signature": true
+   },
+   {
+    "id": 301,
+    "name": "Summoning",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Make a random Zombie that costs <span class=\"st\">2 Brains</span> or less.",
+    "flavor": "It&#x27;s like a blind date... but with Zombies... and fighting.",
+    "signature": false
+   },
+   {
+    "id": 185,
+    "name": "Evaporate",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Destroy a damaged Plant.<br>Draw a card.",
+    "flavor": "Did you know that Plants are 62 percent water? Well, not any more.",
+    "signature": false
+   },
+   {
+    "id": 210,
+    "name": "Acid Rain",
+    "faction": "Zombies",
+    "classes": [
+     "Beastly"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "All Plants on the Ground get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+    "flavor": "Strong enough to destroy a Plant, but pH-balanced for a Zombie.",
+    "signature": false
+   }
+  ]
+ },
+ "ZMech": {
+  "description": "Once watched giant mecha anime for 12 hours straight.",
+  "superpowers": [
+   {
+    "id": 265,
+    "name": "Missile Madness",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty",
+     "Crazy"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Science",
+     "Imp"
+    ],
+    "text": "Do 3 damage to a Plant and 1 damage to all other Plants.",
+    "flavor": "For Z-Mech, any target is a good target.",
+    "signature": true
+   },
+   {
+    "id": 55,
+    "name": "Rock Wall",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+5 Health</span>.",
+    "flavor": "Better than a wall of scissors, but worse than a wall of paper.",
+    "signature": false
+   },
+   {
+    "id": 69,
+    "name": "Brute Strength",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+3 Strength</span>.",
+    "flavor": "Is there any other kind?",
+    "signature": false
+   },
+   {
+    "id": 68,
+    "name": "Electrobolt",
+    "faction": "Zombies",
+    "classes": [
+     "Crazy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Do 3 damage to a Plant.",
+    "flavor": "Ever get zapped with static electricity? It&#x27;s like that, times a bazillion.",
+    "signature": false
+   }
+  ]
+ },
+ "Neptuna": {
+  "description": "She is the first Zombie to fight in a tank.",
+  "superpowers": [
+   {
+    "id": 268,
+    "name": "Octo-Pult",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty",
+     "Sneaky"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Pet"
+    ],
+    "text": "Make a <span class=\"st\">3 Strength</span>/<span class=\"st\">2 Health</span> Octo-Pet with <b>Amphibious</b>, <b>Frenzy</b>.",
+    "flavor": "Octopus incoming! Two words a Plant never wants to hear.",
+    "signature": true
+   },
+   {
+    "id": 246,
+    "name": "Dolphinado",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Pet"
+    ],
+    "text": "<b>Bounce</b> a random Plant.",
+    "flavor": "Weather report calls for afternoon tornados with a 75% chance of sea mammals.",
+    "signature": false
+   },
+   {
+    "id": 219,
+    "name": "Possessed",
+    "faction": "Zombies",
+    "classes": [
+     "Hearty"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie gets <span class=\"st\">+2 Health</span> and <b>Frenzy</b>.",
+    "flavor": "There&#x27;s nothing like a good possession to perk a Zombie up.",
+    "signature": false
+   },
+   {
+    "id": 258,
+    "name": "In-Crypted",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "A Zombie hides in a <b>Gravestone</b>.<br>Draw a card.",
+    "flavor": "Requires eight characters, one upper case, a number, and the letter Z.",
+    "signature": false
+   }
+  ]
+ },
+ "HugeGigantacus": {
+  "description": "Go on, tell him he&#x27;s actually quite small. See what happens. You&#x27;re not going to like it.",
+  "superpowers": [
+   {
+    "id": 576,
+    "name": "Terror-Former 10,000",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy",
+     "Sneaky"
+    ],
+    "rarity": "Legendary",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Science",
+     "Imp"
+    ],
+    "text": "<b>Conjure</b> an Environment and a trick. All Environment and Trick cards in your hand cost <span class=\"st\">1 Brains</span> less.",
+    "flavor": "This is Huge-Gigantacus&#x27; greatest invention ever. It&#x27;s also his only invention. But it&#x27;s best not to point that out to him.",
+    "signature": true
+   },
+   {
+    "id": 577,
+    "name": "Iron Boarder",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Sports",
+     "Imp"
+    ],
+    "text": "<b>Bullseye</b><br><b>While in an Environment:</b> This gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+    "flavor": "Working for a Huge-Gigantacus isn&#x27;t the worst job he&#x27;s ever had. It comes with a 401Z plan, which is more than what most Zombie employers offer.",
+    "attack": 2,
+    "health": 3,
+    "signature": false
+   },
+   {
+    "id": 578,
+    "name": "Teleportation Station",
+    "faction": "Zombies",
+    "classes": [
+     "Brainy"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [
+     "Science"
+    ],
+    "text": "<b>Start of turn:</b> If there&#x27;s a Zombie here, gain a <b>Teleport</b>.",
+    "flavor": "Teleportation is a relatively new technology. Has a few kinks that need ironing out. So yeah, sometimes things get a little...mixed up.",
+    "signature": false
+   },
+   {
+    "id": 579,
+    "name": "Ice Moon",
+    "faction": "Zombies",
+    "classes": [
+     "Sneaky"
+    ],
+    "rarity": "Superpower",
+    "type": "Superpower",
+    "cost": 1,
+    "tribes": [],
+    "text": "Zombies here get <b>Strikethrough</b>.<br><b>When played:</b> <b>Freeze</b> all Plants here.",
+    "flavor": "Be sure to pack a warm sweater.",
+    "signature": false
+   }
+  ]
+ }
+}

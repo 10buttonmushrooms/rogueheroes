@@ -1,0 +1,2085 @@
+{
+  "relics": [
+    {
+      "id": 8,
+      "name": "Sturdy Buckle",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "Your Super-Block Meter keeps its charge between fights. It starts each fight at least half full.",
+      "zombie": "Your Super-Block Meter keeps its charge between fights. It starts each fight at least half full.",
+      "when": "Start of each fight",
+      "icon": "sturdy_buckle.png"
+    },
+    {
+      "id": 9,
+      "name": "Power Harness",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Sun",
+      "plant": "Start of Turn: Get +1 Sun permanently. You can only play 1 card each turn.",
+      "zombie": "Start of Turn: Get +1 Brain permanently. You can only play 1 card each turn.",
+      "when": "Start of every turn",
+      "icon": "power_harness.png"
+    },
+    {
+      "id": 10,
+      "name": "Ace of Spades",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Draw",
+      "plant": "Draw an extra card at the start of each fight.",
+      "zombie": "Draw an extra card at the start of each fight.",
+      "when": "Turn 1, after the mulligan",
+      "icon": "ace_of_spades.png"
+    },
+    {
+      "id": 11,
+      "name": "Torch",
+      "rarity": "Super-Rare",
+      "kind": "Normal",
+      "side": "Plants",
+      "group": "Attack",
+      "plant": "Your Peas get +1 Strength.",
+      "when": "Each time one of your Peas enters play",
+      "needs": "PEASHOOTER",
+      "icon": "torch.png"
+    },
+    {
+      "id": 12,
+      "name": "Pea Barrage",
+      "rarity": "Super-Rare",
+      "kind": "Normal",
+      "side": "Plants",
+      "group": "Attack",
+      "plant": "Your Peas with Double Strike attack three times instead of twice.",
+      "when": "When a Plant with Double Strike attacks again",
+      "needs": "PEASHOOTER+DOUBLE_STRIKE",
+      "icon": "pea_barrage.png"
+    },
+    {
+      "id": 13,
+      "name": "Taco Discount",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Heal",
+      "plant": "Start of each fight: Heal your Hero for 4.",
+      "zombie": "Start of each fight: Heal your Hero for 4.",
+      "when": "Start of the fight",
+      "icon": "taco_discount.png"
+    },
+    {
+      "id": 14,
+      "name": "Fangs",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "When one of your fighters destroys an enemy fighter and survives, it heals fully.",
+      "zombie": "When one of your fighters destroys an enemy fighter and survives, it heals fully.",
+      "when": "When your fighter destroys an enemy and survives",
+      "icon": "fangs.png"
+    },
+    {
+      "id": 15,
+      "name": "Scales",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "When one of your fighters is hurt, it gets +1 Strength.",
+      "zombie": "When one of your fighters is hurt, it gets +1 Strength.",
+      "when": "When one of your fighters is hurt",
+      "icon": "scales.png"
+    },
+    {
+      "id": 16,
+      "name": "Never-Melting Icecube",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Control",
+      "plant": "When an enemy fighter is Frozen, it gets -1/-1.",
+      "zombie": "When an enemy fighter is Frozen, it gets -1/-1.",
+      "when": "When an enemy fighter is Frozen",
+      "icon": "never_melting_icecube.png"
+    },
+    {
+      "id": 17,
+      "name": "Friendship Bracelet",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Plants",
+      "group": "Defense",
+      "plant": "Once per fight, when one of your Plants would be destroyed by damage, it survives with 1 Health instead.",
+      "when": "When a Plant would be destroyed, once per fight",
+      "icon": "friendship_bracelet.png"
+    },
+    {
+      "id": 19,
+      "name": "Popsicle",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Sun",
+      "plant": "If you end a turn with unspent Sun, get +1 Sun next turn.",
+      "zombie": "If you end a turn with unspent Brains, get +1 Brain next turn.",
+      "when": "End of a turn with unspent Sun",
+      "icon": "popsicle.png"
+    },
+    {
+      "id": 20,
+      "name": "Cracked Hourglass",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "The first hit on your Hero each turn does 1 less damage.",
+      "zombie": "The first hit on your Hero each turn does 1 less damage.",
+      "when": "The first hit on your Hero each turn",
+      "icon": "cracked_hourglass.png"
+    },
+    {
+      "id": 21,
+      "name": "Loaded Deck",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Draw",
+      "plant": "Every 3rd card you draw in a fight, draw an extra card. The extra cards don't count.",
+      "zombie": "Every 3rd card you draw in a fight, draw an extra card. The extra cards don't count.",
+      "when": "Every 3rd card you draw",
+      "icon": "loaded_deck.png"
+    },
+    {
+      "id": 22,
+      "name": "Thorny Shield",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Face",
+      "plant": "When your Hero blocks, do 3 Bullseye damage to the enemy Hero.",
+      "zombie": "When your Hero blocks, do 3 Bullseye damage to the enemy Hero.",
+      "when": "Each time your Hero blocks",
+      "icon": "spiked_shield.png"
+    },
+    {
+      "id": 23,
+      "name": "Golden Bandage",
+      "rarity": "Uncommon",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Heal",
+      "plant": "When your Hero blocks, heal your Hero for 3.",
+      "zombie": "When your Hero blocks, heal your Hero for 3.",
+      "when": "Each time your Hero blocks",
+      "icon": "golden_bandage.png"
+    },
+    {
+      "id": 24,
+      "name": "Executioner's Axe",
+      "rarity": "Rare",
+      "kind": "Normal",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "Your fighters destroy any enemy fighter they leave with 1 Health.",
+      "zombie": "Your fighters destroy any enemy fighter they leave with 1 Health.",
+      "when": "When your fighter hits an enemy fighter",
+      "icon": "executioners_axe.png"
+    },
+    {
+      "id": 25,
+      "name": "Boxing Glove",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "The first fighter you play or make each turn gets +1 Strength.",
+      "zombie": "The first fighter you play or make each turn gets +1 Strength.",
+      "when": "The first fighter you play or make each turn",
+      "icon": "boxing_glove.png"
+    },
+    {
+      "id": 26,
+      "name": "Ancient Sundial",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Sun",
+      "plant": "On turns 1, 3, 5 and so on, get +1 Sun that turn.",
+      "zombie": "On turns 1, 3, 5 and so on, get +1 Brain that turn.",
+      "when": "Turns 1, 3, 5 and so on",
+      "icon": "broken_compass.png"
+    },
+    {
+      "id": 27,
+      "name": "Glass Cannon",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "Your fighters get +1 Strength. Your Hero takes 1 extra damage from each hit.",
+      "zombie": "Your fighters get +1 Strength. Your Hero takes 1 extra damage from each hit.",
+      "when": "When a fighter enters play, and when your Hero is hit",
+      "icon": "glass_cannon.png"
+    },
+    {
+      "id": 28,
+      "name": "Emergency Battery",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "Once per fight, when your Hero drops to 20 Health or less, draw a card and get +2 Sun next turn.",
+      "zombie": "Once per fight, when your Hero drops to 20 Health or less, draw a card and get +2 Brains next turn.",
+      "when": "When your Hero drops to 20 Health or less, once per fight",
+      "icon": "emergency_battery.png"
+    },
+    {
+      "id": 29,
+      "name": "Phoenix Feather",
+      "rarity": "Legendary",
+      "kind": "Legendary",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "Once per run, when your Hero would be defeated, it survives with 1 Health instead. Then this relic is gone.",
+      "zombie": "Once per run, when your Hero would be defeated, it survives with 1 Health instead. Then this relic is gone.",
+      "when": "When your Hero would be defeated",
+      "icon": "phoenix_feather.png"
+    },
+    {
+      "id": 30,
+      "name": "War Banner",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "The first fighter you play or make each fight gets +1/+1.",
+      "zombie": "The first fighter you play or make each fight gets +1/+1.",
+      "when": "The first fighter you play or make each fight",
+      "icon": "war_banner.png"
+    },
+    {
+      "id": 31,
+      "name": "Crown of Thorns",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Face",
+      "plant": "The first time each turn your Hero is hurt, do 2 damage to the enemy Hero.",
+      "zombie": "The first time each turn your Hero is hurt, do 2 damage to the enemy Hero.",
+      "when": "The first time each turn your Hero is hurt",
+      "icon": "crown_of_thorns.png"
+    },
+    {
+      "id": 33,
+      "name": "Iron Heart",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Defense",
+      "plant": "Attacks on your Hero do 1 less damage, but never less than 1.",
+      "zombie": "Attacks on your Hero do 1 less damage, but never less than 1.",
+      "when": "When a fighter attacks your Hero",
+      "icon": "iron_heart.png"
+    },
+    {
+      "id": 34,
+      "name": "Bottomless Backpack",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Draw",
+      "plant": "Start of Turn: If you have 3 or fewer cards in hand, draw an extra card.",
+      "zombie": "Start of Turn: If you have 3 or fewer cards in hand, draw an extra card.",
+      "when": "Start of a turn with 3 or fewer cards in hand",
+      "icon": "bottomless_backpack.png"
+    },
+    {
+      "id": 35,
+      "name": "Solar Crown",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Sun",
+      "plant": "The first time each turn you spend your last Sun, get 2 Sun back.",
+      "zombie": "The first time each turn you spend your last Brain, get 2 Brains back.",
+      "when": "The first time each turn you spend your last Sun",
+      "icon": "solar_crown.png"
+    },
+    {
+      "id": 36,
+      "name": "Battle Horn",
+      "rarity": "Super-Rare",
+      "kind": "Elite",
+      "side": "Both",
+      "group": "Attack",
+      "plant": "When you play or make your first fighter each turn, your other fighters get +1 Strength this turn.",
+      "zombie": "When you play or make your first fighter each turn, your other fighters get +1 Strength this turn.",
+      "when": "The first fighter you play or make each turn",
+      "icon": "battle_horn.png"
+    },
+    {
+      "id": 301,
+      "name": "Green Bee",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Attack",
+      "zombie": "Whenever a Zombie is played or made, a random Zombie gets +1/+1.",
+      "when": "Whenever you play or make a Zombie",
+      "hero": "Green Shadow",
+      "icon": "boss_green_bee.png"
+    },
+    {
+      "id": 302,
+      "name": "Narcoleptic Shrooms",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Control",
+      "zombie": "Once per game, pick a lane. Plants there can't attack for 2 turns.",
+      "when": "On your turn, once per game",
+      "hero": "Night cap",
+      "icon": "boss_sleep_mask.png"
+    },
+    {
+      "id": 303,
+      "name": "Chomper Dentures",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Attack",
+      "zombie": "Zombies with 4 Strength or more have Strikethrough.",
+      "when": "While a Zombie has 4 or more Strength",
+      "hero": "Chompzilla",
+      "icon": "boss_chomper_dentures.png"
+    },
+    {
+      "id": 304,
+      "name": "Hot Potato",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Control",
+      "zombie": "When a Zombie is destroyed, deal 2 damage to a random Plant.",
+      "when": "Whenever a Zombie is destroyed",
+      "hero": "Spudow",
+      "icon": "boss_hot_potato.png"
+    },
+    {
+      "id": 305,
+      "name": "Solar Corona",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Control",
+      "zombie": "All Plants have Burning 1. Plants on Heights or in the Water lane have Burning 2 instead.",
+      "when": "All game",
+      "hero": "Solar Flare",
+      "icon": "boss_solar_corona.png"
+    },
+    {
+      "id": 306,
+      "name": "Corpse Shell",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Defense",
+      "zombie": "Zombies that cost 3 Brains or less have Armored 1.",
+      "when": "While a cheap Zombie is in play",
+      "hero": "Wall-Knight",
+      "icon": "boss_corpse_shell.png"
+    },
+    {
+      "id": 307,
+      "name": "Capacitor",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Sun",
+      "zombie": "Up to 2 unspent Brains carry over to your next turn.",
+      "when": "End of your turn",
+      "hero": "Citron",
+      "icon": "boss_capacitor.png"
+    },
+    {
+      "id": 308,
+      "name": "Protein Shake",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Attack",
+      "zombie": "Whenever one of your Zombies destroys a Plant, it gets +2 Strength.",
+      "when": "Whenever a Zombie of yours destroys a Plant",
+      "hero": "Grass Knuckles",
+      "icon": "boss_protein_shake.png"
+    },
+    {
+      "id": 309,
+      "name": "Powder Keg",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Control",
+      "zombie": "Once per game, deal 4 damage to a Plant and 1 damage to the Plants in the lanes beside it.",
+      "when": "On your turn, once per game",
+      "hero": "Captain Combustible",
+      "icon": "boss_powder_keg.png"
+    },
+    {
+      "id": 310,
+      "name": "Eye of Spyris",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Control",
+      "zombie": "Once per game, look at your opponent's hand and destroy up to two cards.",
+      "when": "On your turn, once per game",
+      "hero": "Rose",
+      "icon": "boss_eye_of_spyris.png"
+    },
+    {
+      "id": 311,
+      "name": "Twin Carrots",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Zombies",
+      "group": "Attack",
+      "zombie": "Once per game, you may create a perfect copy of a Zombie in a random lane.",
+      "when": "On your turn, once per game",
+      "hero": "Beta-Carrotina",
+      "icon": "boss_twin_carrots.png"
+    },
+    {
+      "id": 321,
+      "name": "Overclock Chip",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Defense",
+      "plant": "Before your Plants' first combat, they get extra Health for that turn. +1 from turn 2 and +2 from turn 5.",
+      "when": "Before combat",
+      "hero": "Rustbolt",
+      "icon": "boss_overclock_chip.png"
+    },
+    {
+      "id": 322,
+      "name": "Pocket Watch",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Once per game, bounce a Zombie. It costs 1 more to play again.",
+      "when": "On your turn, once per game",
+      "hero": "Professor Brainstorm",
+      "icon": "boss_pocket_watch.png"
+    },
+    {
+      "id": 323,
+      "name": "Telephone Pole",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Once per game, deal 5 damage to the Zombie with the most Health.",
+      "when": "On your turn, once per game",
+      "hero": "The Smash",
+      "icon": "boss_telephone_pole.png"
+    },
+    {
+      "id": 324,
+      "name": "Bug Zapper",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Zombies that cost 2 Brains or less take 2 damage when they're played or made.",
+      "when": "Whenever a cheap Zombie is played or made",
+      "hero": "Impfinity",
+      "icon": "boss_bug_zapper.png"
+    },
+    {
+      "id": 325,
+      "name": "Hero Cape",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Defense",
+      "plant": "While you have 4 or more Plants, your Hero can't be hurt.",
+      "when": "While you have 4 or more Plants",
+      "hero": "Super Brainz",
+      "icon": "boss_hero_cape.png"
+    },
+    {
+      "id": 326,
+      "name": "Disco Ball",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Once per game, all Zombies get -2 Strength for that turn.",
+      "when": "On your turn, once per game",
+      "hero": "Electric Boogaloo",
+      "icon": "boss_disco_ball.png"
+    },
+    {
+      "id": 327,
+      "name": "Snow Warning",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "At the start of each turn, all Zombies get 1 Chilled. A Zombie with 3 Chilled is Frozen.",
+      "when": "Start of every turn",
+      "hero": "Brain Freeze",
+      "icon": "boss_snow_warning.png"
+    },
+    {
+      "id": 328,
+      "name": "Atef Cone",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Once per game, damage a Zombie for half of its max Health. If it's destroyed, make a Plant that costs 2 Sun there.",
+      "when": "On your turn, once per game",
+      "hero": "Immorticia",
+      "icon": "boss_atef_crown.png"
+    },
+    {
+      "id": 329,
+      "name": "Missile Pod",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Attack",
+      "plant": "Every 2nd turn, deal 2 damage to each of the enemy's two strongest fighters.",
+      "when": "Start of every 2nd turn",
+      "hero": "Z-Mech",
+      "icon": "boss_missile_pod.png"
+    },
+    {
+      "id": 330,
+      "name": "Conch Shell",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Attack",
+      "plant": "Plants in the Water lane get +1/+2.",
+      "when": "While a Plant is in the Water lane",
+      "hero": "Neptuna",
+      "icon": "boss_conch_shell.png"
+    },
+    {
+      "id": 331,
+      "name": "Mighty Flying Thing",
+      "rarity": "Legendary",
+      "kind": "Boss",
+      "side": "Plants",
+      "group": "Control",
+      "plant": "Once per game, move a Plant to another lane. It deals 4 damage to a Zombie there.",
+      "when": "On your turn, once per game",
+      "hero": "Huge-Gigantacus",
+      "icon": "boss_mighty_flying_thing.png"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "spudow",
+      "hero": "Spudow",
+      "heroId": "Spudow",
+      "side": "Plants",
+      "title": "Here, Hold This",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "His new Plants hold Hot Potatoes",
+          "text": "His new Plants hold a Hot Potato for 2 turns, two at a time (the oldest passes it on). One destroyed holding it attacks its lane for 3 damage."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "His new Plants hold Hot Potatoes",
+          "text": "His new Plants hold a Hot Potato for 3 turns, two at a time (the oldest passes it on). One destroyed holding it attacks its lane for 4."
+        },
+        {
+          "label": "Final Boss",
+          "short": "His new Plants hold Hot Potatoes",
+          "text": "His new Plants hold a Hot Potato for 3 turns, three at a time (the oldest passes it on). One destroyed holding it attacks its lane for 6."
+        }
+      ],
+      "relic": "Hot Potato"
+    },
+    {
+      "id": "citron",
+      "hero": "Citron",
+      "heroId": "Citron",
+      "side": "Plants",
+      "title": "Bounty Hacker",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Each new Zombie costs you Brains",
+          "text": "His new Plants have Barrier until the next turn starts. When Tricks begin, you lose 2 Brains for each Zombie you made or played this turn."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Each new Zombie costs you Brains",
+          "text": "His new Plants have Barrier for 2 turns. As Tricks begin, you lose 2 Brains per Zombie you made or played this turn."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Each new Zombie costs you Brains",
+          "text": "His new Plants have Barrier with no timer. As Tricks begin, you lose 3 Brains per Zombie you made or played this turn."
+        }
+      ],
+      "relic": "Capacitor"
+    },
+    {
+      "id": "solarflare",
+      "hero": "Solar Flare",
+      "heroId": "Sunflower",
+      "side": "Plants",
+      "title": "El Niño",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Your Zombies are always Burning",
+          "text": "All Zombies have Burning 2. She starts with +1 Sun."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Your Zombies are always Burning",
+          "text": "All Zombies have Burning 2. She starts with +2 Sun."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Your Zombies are always Burning",
+          "text": "All Zombies have Burning 3. She starts with +2 Sun."
+        }
+      ],
+      "relic": "Solar Corona"
+    },
+    {
+      "id": "chompzilla",
+      "hero": "Chompzilla",
+      "heroId": "Chomper",
+      "side": "Plants",
+      "title": "Dinner Time",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "She eats your hurt Zombies",
+          "text": "Hurt Zombies are targeted, two at a time (the oldest goes first). Each turn she eats every targeted Zombie and heals 2 for each."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "She eats your hurt Zombies",
+          "text": "Hurt Zombies are targeted, three at a time (the oldest goes first). Each turn she eats every targeted Zombie and heals 3 for each."
+        },
+        {
+          "label": "Final Boss",
+          "short": "She eats your hurt Zombies",
+          "text": "Hurt Zombies are targeted, four at a time (the oldest goes first). Each turn she eats every targeted Zombie and heals 4 for each."
+        }
+      ],
+      "relic": "Chomper Dentures"
+    },
+    {
+      "id": "greenshadow",
+      "hero": "Green Shadow",
+      "heroId": "Penelopea",
+      "side": "Plants",
+      "title": "Prep Time",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Playing a Plant buffs her Plants",
+          "text": "When she plays or makes a Plant, two random Plants of hers get +1/+1."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Playing a Plant buffs her Plants",
+          "text": "When she plays or makes a Plant, three random Plants of hers get +1/+1."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Playing a Plant buffs her Plants",
+          "text": "When she plays or makes a Plant, four random Plants of hers get +2/+1."
+        }
+      ],
+      "relic": "Green Bee"
+    },
+    {
+      "id": "wallknight",
+      "hero": "Wall-Knight",
+      "heroId": "WallKnight",
+      "side": "Plants",
+      "title": "Shields Up",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Blocks forever and gets Sun",
+          "text": "He can block any number of times, and his Block Meter always fills 2 or 3. Each time he blocks, he gets 1 Sun next turn."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Blocks forever and gets Sun",
+          "text": "He can block any number of times, and his Block Meter always fills 3. Each time he blocks, he gets 2 Sun next turn."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Blocks forever and gets Sun",
+          "text": "He can block any number of times, and his Block Meter always fills 4. Each time he blocks, he gets 2 Sun next turn. Superpowers he gets from blocking cost 1 less."
+        }
+      ],
+      "relic": "Corpse Shell"
+    },
+    {
+      "id": "betacarrotina",
+      "hero": "Beta-Carrotina",
+      "heroId": "BetaCarrotina",
+      "side": "Plants",
+      "title": "Twinsies!",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Her Plants come in twos",
+          "text": "When she plays or makes a Plant, a 2/1 copy of it appears in a random lane."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Her Plants come in twos",
+          "text": "When she plays or makes a Plant, a 2/2 copy of it appears in a random lane."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Her Plants come in twos",
+          "text": "When she plays or makes a Plant, a 2/3 copy of it appears in a random lane."
+        }
+      ],
+      "relic": "Twin Carrots"
+    },
+    {
+      "id": "captain",
+      "hero": "Captain Combustible",
+      "heroId": "Scortchwood",
+      "side": "Plants",
+      "title": "Kono Powa!",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Dead Zombies power his Plants",
+          "text": "His Plants have Anti-Hero 2. When one of your Zombies is destroyed, his Plants get +1 Strength."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Dead Zombies power his Plants",
+          "text": "His Plants have Anti-Hero 2. When one of your Zombies is destroyed, his Plants get +2 Strength."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Dead Zombies power his Plants",
+          "text": "His Plants have Anti-Hero 3. When one of your Zombies is destroyed, his Plants get +3 Strength."
+        }
+      ],
+      "relic": "Powder Keg"
+    },
+    {
+      "id": "grassknuckles",
+      "hero": "Grass Knuckles",
+      "heroId": "Grass_Knuckles",
+      "side": "Plants",
+      "title": "Gym Battle",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "His Plants get stronger as they hit",
+          "text": "When one of his Plants hurts a Zombie or your Hero and survives, it gets +1/+1."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "His Plants get stronger as they hit",
+          "text": "When one of his Plants hurts a Zombie or your Hero and survives, it gets +2/+1."
+        },
+        {
+          "label": "Final Boss",
+          "short": "His Plants get stronger as they hit",
+          "text": "When one of his Plants hurts a Zombie or your Hero and survives, it gets +2/+2."
+        }
+      ],
+      "relic": "Protein Shake"
+    },
+    {
+      "id": "rose",
+      "hero": "Rose",
+      "heroId": "Rose",
+      "side": "Plants",
+      "title": "Guessing Game",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Cripples your Zombies into Goats",
+          "text": "Her Sun and Hand are hidden. Zombies with 1 Strength or less become Goats. Each turn, 2 random Non-Goat Zombies get -2 Strength."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Cripples your Zombies into Goats",
+          "text": "Her Sun and Hand are hidden. Zombies with 1 Strength or less become Goats. Each turn, 3 random Non-Goat Zombies get -3 Strength."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Cripples your Zombies into Goats",
+          "text": "Her Sun and Hand are hidden. Zombies with 1 Strength or less become Goats. Each turn, 3 random Non-Goat Zombies get -4 Strength."
+        }
+      ],
+      "relic": "Eye of Spyris"
+    },
+    {
+      "id": "nightcap",
+      "hero": "Night cap",
+      "heroId": "NightCap",
+      "side": "Plants",
+      "title": "Noxious Fumes",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Toxic fumes confuse Zombies",
+          "text": "Zombie abilities, Tricks and Environments have a 25% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Toxic fumes confuse Zombies",
+          "text": "Zombie abilities, Tricks and Environments have a 33% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Toxic fumes confuse Zombies",
+          "text": "Zombie abilities, Tricks and Environments have a 50% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
+        }
+      ],
+      "relic": "Narcoleptic Shrooms"
+    },
+    {
+      "id": "smash",
+      "hero": "The Smash",
+      "heroId": "Gargantuar",
+      "side": "Zombies",
+      "title": "Weight Cutting",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Cheap Zombies, Vulnerable Plants",
+          "text": "Zombies cost 1 less and Zombie Tricks cost 1 more. Plants have Vulnerable 1. When a Plant is destroyed, the weakest Zombie gains +2 Strength."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Cheap Zombies, Vulnerable Plants",
+          "text": "Zombies cost 1 less and Zombie Tricks cost 1 more. Plants have Vulnerable 2. When a Plant is destroyed, the weakest Zombie gains +3 Strength."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Cheap Zombies, Vulnerable Plants",
+          "text": "Zombies cost 1 less and Zombie Tricks cost 1 more. Plants have Vulnerable 2. When a Plant is destroyed, the weakest Zombie gains +4 Strength."
+        }
+      ],
+      "relic": "Telephone Pole"
+    },
+    {
+      "id": "professor",
+      "hero": "Professor Brainstorm",
+      "heroId": "Professor",
+      "side": "Zombies",
+      "title": "Science Accredited",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Extra Brains, cards and superpowers",
+          "text": "Once per turn, when a Zombie arrives on his side, he gains +1 Brain this turn. When he blocks, he gets an extra random superpower. Each turn, he Conjures a random card."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Extra Brains, cards and superpowers",
+          "text": "Once per turn, when a Zombie arrives on his side, he gains +2 Brains this turn. When he blocks, he gets an extra random superpower. Each turn, he Conjures a random card."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Extra Brains, cards and superpowers",
+          "text": "Once per turn, when a Zombie arrives on his side, he gains +3 Brains this turn. When he blocks, he gets an extra random superpower. Each turn, he Conjures a random card."
+        }
+      ],
+      "relic": "Pocket Watch"
+    },
+    {
+      "id": "zmech",
+      "hero": "Z-Mech",
+      "heroId": "ZMech",
+      "side": "Zombies",
+      "title": "360 No-Scope",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Shoots random Plants each turn",
+          "text": "Start of turn: Do 2 damage to 3 random Plants and remove their armor. When one is destroyed by this, all Zombies get +1 Strength."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Shoots random Plants each turn",
+          "text": "Start of turn: Do 3 damage to 4 random Plants and remove their armor. When one is destroyed by this, all Zombies get +2 Strength."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Shoots random Plants each turn",
+          "text": "Start of turn: Do 3 damage to 5 random Plants and remove their armor. When one is destroyed by this, all Zombies get +2 Strength."
+        }
+      ],
+      "relic": "Missile Pod"
+    },
+    {
+      "id": "impfinity",
+      "hero": "Impfinity",
+      "heroId": "Impfinity",
+      "side": "Zombies",
+      "title": "Small Soldiers",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "His Zombies hurt all Plants",
+          "text": "Start of turn: All Plants take 1 damage for each Zombie. All Plants have Vulnerable 1."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "His Zombies hurt all Plants",
+          "text": "Start of turn: All Plants take 2 damage for each Zombie. All Plants have Vulnerable 1."
+        },
+        {
+          "label": "Final Boss",
+          "short": "His Zombies hurt all Plants",
+          "text": "Start of turn: All Plants take 2 damage for each Zombie. All Plants have Vulnerable 2."
+        }
+      ],
+      "relic": "Bug Zapper"
+    },
+    {
+      "id": "neptuna",
+      "hero": "Neptuna",
+      "heroId": "Neptuna",
+      "side": "Zombies",
+      "title": "Rising Tide",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Her Zombies have Frenzy and grow",
+          "text": "Her Zombies have Frenzy and Amphibious. When one of her Zombies destroys a Plant, it gets +1/+2."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Her Zombies have Frenzy and grow",
+          "text": "Her Zombies have Frenzy and Amphibious. When one of her Zombies destroys a Plant, it gets +2/+2."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Her Zombies have Frenzy and grow",
+          "text": "Her Zombies have Frenzy and Amphibious. When one of her Zombies destroys a Plant, it gets +2/+3."
+        }
+      ],
+      "relic": "Conch Shell"
+    },
+    {
+      "id": "brainfreeze",
+      "hero": "Brain Freeze",
+      "heroId": "BrainFreeze",
+      "side": "Zombies",
+      "title": "Abominable Snow",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Anything Frozen is destroyed",
+          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 1. When a Plant hurts him, it gets Chilled 2."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Anything Frozen is destroyed",
+          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 2. When a Plant hurts him, it gets Chilled 2."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Anything Frozen is destroyed",
+          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 2. When a Plant hurts him, it gets Chilled 2."
+        }
+      ],
+      "relic": "Snow Warning"
+    },
+    {
+      "id": "superbrainz",
+      "hero": "Super Brainz",
+      "heroId": "CptBrainz",
+      "side": "Zombies",
+      "title": "Brainmobile",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "His Zombies have Anti-Hero",
+          "text": "All Zombies have Anti-Hero 2. Start of turn: he gains a Smoke Bomb that costs 0."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "His Zombies have Anti-Hero",
+          "text": "All Zombies have Anti-Hero 3. Start of turn: he gains a Smoke Bomb that costs 0."
+        },
+        {
+          "label": "Final Boss",
+          "short": "His Zombies have Anti-Hero",
+          "text": "All Zombies have Anti-Hero 4. Start of turn: he gains a Smoke Bomb that costs 0."
+        }
+      ],
+      "relic": "Hero Cape"
+    },
+    {
+      "id": "rustbolt",
+      "hero": "Rustbolt",
+      "heroId": "Cyborg",
+      "side": "Zombies",
+      "title": "Overclock",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "His Zombies are strong but burn",
+          "text": "His Zombies have +2 Strength, but they have Burning 1. When a Zombie is destroyed, the next Zombie he plays gets +1 Health."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "His Zombies are strong but burn",
+          "text": "His Zombies have +3 Strength, but they have Burning 2. When a Zombie is destroyed, the next Zombie he plays gets +1 Health."
+        },
+        {
+          "label": "Final Boss",
+          "short": "His Zombies are strong but burn",
+          "text": "His Zombies have +4 Strength, but they have Burning 3. When a Zombie is destroyed, the next Zombie he plays gets +2 Health."
+        }
+      ],
+      "relic": "Overclock Chip"
+    },
+    {
+      "id": "boogaloo",
+      "hero": "Electric Boogaloo",
+      "heroId": "Disco",
+      "side": "Zombies",
+      "title": "Dance til' You Drop",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "The Spotlight moves lane to lane",
+          "text": "The Spotlight moves across the non-water lanes each turn. At turn start, Plants in it take 4 damage. His Zombies in it get +3 Strength. Plants dying in it heal him 3."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "The Spotlight moves lane to lane",
+          "text": "The Spotlight moves across the non-water lanes each turn. At turn start, Plants in it take 6 damage. His Zombies in it get +4 Strength. Plants dying in it heal him 4."
+        },
+        {
+          "label": "Final Boss",
+          "short": "The Spotlight moves lane to lane",
+          "text": "The Spotlight moves across the non-water lanes each turn. At turn start, Plants in it take 8 damage. His Zombies in it get +5 Strength. Plants dying in it heal him 4."
+        }
+      ],
+      "relic": "Disco Ball"
+    },
+    {
+      "id": "immorticia",
+      "hero": "Immorticia",
+      "heroId": "Witch",
+      "side": "Zombies",
+      "title": "Darwinism",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Her Zombies grow and evolve",
+          "text": "While a Plant is in front of a Zombie, the Zombie has +2 Health. When a Zombie destroys a Plant and survives, it turns into a random Zombie that costs 1 more."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Her Zombies grow and evolve",
+          "text": "While a Plant is in front of a Zombie, the Zombie has +3 Health. When a Zombie destroys a Plant and survives, it turns into a random Zombie that costs 1 more."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Her Zombies grow and evolve",
+          "text": "While a Plant is in front of a Zombie, the Zombie has +4 Health. When a Zombie destroys a Plant and survives, it turns into a random Zombie that costs 1 more."
+        }
+      ],
+      "relic": "Atef Cone"
+    },
+    {
+      "id": "gigantacus",
+      "hero": "Huge-Gigantacus",
+      "heroId": "HugeGigantacus",
+      "side": "Zombies",
+      "title": "Twisted Dimensions",
+      "acts": [
+        {
+          "label": "Act 1 Boss",
+          "short": "Zombies strike through",
+          "text": "Zombies with 3 or more Strength have Strikethrough. He may play one Zombie a turn during tricks."
+        },
+        {
+          "label": "Act 2 Boss",
+          "short": "Zombies strike through",
+          "text": "Zombies with 2 or more Strength have Strikethrough. He may play two Zombies a turn during tricks."
+        },
+        {
+          "label": "Final Boss",
+          "short": "Zombies strike through",
+          "text": "Zombies with 2 or more Strength have Strikethrough. He may play three Zombies a turn during tricks."
+        }
+      ],
+      "relic": "Mighty Flying Thing"
+    }
+  ],
+  "elites": [
+    {
+      "id": "ravenous",
+      "hero": "Chompzilla",
+      "heroId": "Chomper",
+      "side": "Plants",
+      "name": "Ravenous",
+      "color": "#c0392b",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "A Zombie is eaten every 2nd turn",
+          "text": "Every other turn the Zombie with the least Health is eaten if it has 2 Health or less."
+        },
+        {
+          "label": "Act 2",
+          "short": "A Zombie is eaten every 2nd turn",
+          "text": "Every other turn the Zombie with the least Health is eaten if it has 3 Health or less."
+        },
+        {
+          "label": "Act 3",
+          "short": "A Zombie is eaten each turn",
+          "text": "At the start of each turn the Zombie with the least Health is eaten if it has 3 Health or less."
+        }
+      ]
+    },
+    {
+      "id": "sniper",
+      "hero": "Green Shadow",
+      "heroId": "Penelopea",
+      "side": "Plants",
+      "name": "Sniper",
+      "color": "#27ae60",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "A Zombie takes 2 every 2nd turn",
+          "text": "Every other turn she does 2 damage to your Zombie with the most Strength."
+        },
+        {
+          "label": "Act 2",
+          "short": "Your best Zombie takes 2 each turn",
+          "text": "At the start of each turn she does 2 damage to your Zombie with the most Strength."
+        },
+        {
+          "label": "Act 3",
+          "short": "Your best Zombie takes 3 each turn",
+          "text": "At the start of each turn she does 3 damage to your Zombie with the most Strength."
+        }
+      ]
+    },
+    {
+      "id": "uncrackable",
+      "hero": "Wall-Knight",
+      "heroId": "WallKnight",
+      "side": "Plants",
+      "name": "Uncrackable",
+      "color": "#a0784a",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "He takes at most 4 damage a hit",
+          "text": "No single hit does more than 4 damage to him."
+        },
+        {
+          "label": "Act 2",
+          "short": "He takes at most 3 damage a hit",
+          "text": "No single hit does more than 3 damage to him."
+        },
+        {
+          "label": "Act 3",
+          "short": "At most 3 a hit, Plants take 1 less",
+          "text": "No single hit does more than 3 damage to him, and his Plants take 1 less damage from every hit."
+        }
+      ]
+    },
+    {
+      "id": "amplify",
+      "hero": "Beta-Carrotina",
+      "heroId": "BetaCarrotina",
+      "side": "Plants",
+      "name": "Amplify",
+      "color": "#e67e22",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Plants get +1 per Plant next door",
+          "text": "Her Plants get +1 Strength for each Plant next door."
+        },
+        {
+          "label": "Act 2",
+          "short": "+1 per Plant next door, +1 Health",
+          "text": "Her Plants get +1 Strength for each Plant next door. They also have +1 Health."
+        },
+        {
+          "label": "Act 3",
+          "short": "+2 per Plant next door, +1 Health",
+          "text": "Her Plants get +2 Strength for each Plant next door. They also have +1 Health."
+        }
+      ]
+    },
+    {
+      "id": "blaze",
+      "hero": "Captain Combustible",
+      "heroId": "Scortchwood",
+      "side": "Plants",
+      "name": "Blaze",
+      "color": "#e0531f",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Sets Zombies and your Hero on fire",
+          "text": "When his Plants hurt a Zombie or your Hero, it gets Burning 1 for 2 turns. Each hit adds more."
+        },
+        {
+          "label": "Act 2",
+          "short": "Sets Zombies and your Hero on fire",
+          "text": "When his Plants hurt a Zombie or your Hero, it gets Burning 1 for 3 turns. Each hit adds more."
+        },
+        {
+          "label": "Act 3",
+          "short": "Sets Zombies and your Hero on fire",
+          "text": "When his Plants hurt a Zombie or your Hero, it gets Burning 2 for 2 turns. Each hit adds more."
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "hero": "Grass Knuckles",
+      "heroId": "Grass_Knuckles",
+      "side": "Plants",
+      "name": "Combo",
+      "color": "#d35400",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "His 3+ cost Plants have Frenzy",
+          "text": "His Plants that cost 3 or more have Frenzy: when they destroy a fighter they attack again."
+        },
+        {
+          "label": "Act 2",
+          "short": "His 2+ cost Plants have Frenzy",
+          "text": "His Plants that cost 2 or more have Frenzy: when they destroy a fighter they attack again."
+        },
+        {
+          "label": "Act 3",
+          "short": "His Plants have Frenzy",
+          "text": "His Plants have Frenzy: when they destroy a fighter they attack again."
+        }
+      ]
+    },
+    {
+      "id": "weed-whack",
+      "hero": "Rose",
+      "heroId": "Rose",
+      "side": "Plants",
+      "name": "Weed Whack",
+      "color": "#5f8f2e",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "First hit on her Plants costs 1",
+          "text": "The first time a Zombie hurts one of her Plants, it gets -1 Strength for good."
+        },
+        {
+          "label": "Act 2",
+          "short": "Hitting her Plants costs 1 Strength",
+          "text": "A Zombie that hurts one of her Plants gets -1 Strength for good."
+        },
+        {
+          "label": "Act 3",
+          "short": "Hitting her Plants costs 2 Strength",
+          "text": "A Zombie that hurts one of her Plants gets -2 Strength for good."
+        }
+      ]
+    },
+    {
+      "id": "spore-cloud",
+      "hero": "Night Cap",
+      "heroId": "NightCap",
+      "side": "Plants",
+      "name": "Spore Cloud",
+      "color": "#a5d82e",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Zombies facing Plants get Poisoned 2",
+          "text": "Before combat, the Zombies facing one of his Plants are Poisoned (2)."
+        },
+        {
+          "label": "Act 2",
+          "short": "Zombies facing Plants get Poisoned 3",
+          "text": "Before combat, the Zombies facing one of his Plants are Poisoned (3)."
+        },
+        {
+          "label": "Act 3",
+          "short": "Zombies facing Plants get Poisoned 3",
+          "text": "Before combat, the Zombies facing one of his Plants are Poisoned (3)."
+        }
+      ]
+    },
+    {
+      "id": "spud-bombs",
+      "hero": "Spudow",
+      "heroId": "Spudow",
+      "side": "Plants",
+      "name": "Spud Bombs",
+      "color": "#8b4a1a",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Destroyed Plants hit back for 2",
+          "text": "When one of his Plants is destroyed, the fighter across from it takes 2 damage."
+        },
+        {
+          "label": "Act 2",
+          "short": "Destroyed Plants hit back for 3",
+          "text": "When one of his Plants is destroyed, the fighter across from it takes 3 damage."
+        },
+        {
+          "label": "Act 3",
+          "short": "Destroyed Plants hit back for 4",
+          "text": "When one of his Plants is destroyed, the fighter across from it takes 4 damage."
+        }
+      ]
+    },
+    {
+      "id": "peel-shield",
+      "hero": "Citron",
+      "heroId": "Citron",
+      "side": "Plants",
+      "name": "Peel Shield",
+      "color": "#e8c230",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "First Plant a turn blocks a hit",
+          "text": "The first Plant he plays or makes each turn blocks the first hit it takes."
+        },
+        {
+          "label": "Act 2",
+          "short": "His Plants block their first hit",
+          "text": "Each of his Plants blocks the first hit it takes."
+        },
+        {
+          "label": "Act 3",
+          "short": "His Plants block their first 2 hits",
+          "text": "Each of his Plants blocks the first two hits it takes."
+        }
+      ]
+    },
+    {
+      "id": "sunburn",
+      "hero": "Solar Flare",
+      "heroId": "Sunflower",
+      "side": "Plants",
+      "name": "Sunburn",
+      "color": "#e0a800",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "+1 Sun, first Zombie takes 1, burns",
+          "text": "She gets 1 extra Sun each turn. The first Zombie you play or make each turn takes 1 damage and gets Burning 2 for 1 turn."
+        },
+        {
+          "label": "Act 2",
+          "short": "+1 Sun, first Zombie takes 2, burns",
+          "text": "She gets 1 extra Sun each turn. The first Zombie you play or make each turn takes 2 damage and gets Burning 2 for 2 turns."
+        },
+        {
+          "label": "Act 3",
+          "short": "+1 Sun, first Zombie takes 3, burns",
+          "text": "She gets 1 extra Sun each turn. The first Zombie you play or make each turn takes 3 damage and gets Burning 2 for 2 turns."
+        }
+      ]
+    },
+    {
+      "id": "slippery",
+      "hero": "Impfinity",
+      "heroId": "Impfinity",
+      "side": "Zombies",
+      "name": "Slippery",
+      "color": "#8e44ad",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "His 3+ cost Zombies are Gravestones",
+          "text": "His Zombies that cost 3 or more are played in Gravestones."
+        },
+        {
+          "label": "Act 2",
+          "short": "His 2+ cost Zombies are Gravestones",
+          "text": "His Zombies that cost 2 or more are played in Gravestones."
+        },
+        {
+          "label": "Act 3",
+          "short": "His Zombies are Gravestones",
+          "text": "His Zombies are played in Gravestones."
+        }
+      ]
+    },
+    {
+      "id": "undertow",
+      "hero": "Neptuna",
+      "heroId": "Neptuna",
+      "side": "Zombies",
+      "name": "Undertow",
+      "color": "#2e86c1",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "A Plant is Bounced every 2nd turn",
+          "text": "At the start of every other turn, your Plant with the highest Health is Bounced."
+        },
+        {
+          "label": "Act 2",
+          "short": "A Plant is Bounced each turn",
+          "text": "At the start of each turn, your Plant with the highest Health is Bounced."
+        },
+        {
+          "label": "Act 3",
+          "short": "2 Plants are Bounced each turn",
+          "text": "At the start of each turn, your two Plants with the highest Health are Bounced."
+        }
+      ]
+    },
+    {
+      "id": "cold-snap",
+      "hero": "Brain Freeze",
+      "heroId": "BrainFreeze",
+      "side": "Zombies",
+      "name": "Cold Snap",
+      "color": "#7fc8f8",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Best Plant is Frozen every 2nd turn",
+          "text": "At the start of every other turn, your strongest Plant is Frozen."
+        },
+        {
+          "label": "Act 2",
+          "short": "Your best Plant is Frozen each turn",
+          "text": "At the start of each turn, your strongest Plant is Frozen."
+        },
+        {
+          "label": "Act 3",
+          "short": "Best Plant Frozen, 2 can't attack",
+          "text": "At the start of each turn, your strongest Plant is Frozen, and your two strongest Plants can't attack this turn."
+        }
+      ]
+    },
+    {
+      "id": "carried-away",
+      "hero": "Super Brainz",
+      "heroId": "CptBrainz",
+      "side": "Zombies",
+      "name": "Carried Away",
+      "color": "#d4a017",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "A Zombie moves, hits every 2nd turn",
+          "text": "Every other turn, before combat, his strongest Zombie facing a Plant moves to the rightmost empty lane and does a Bonus Attack."
+        },
+        {
+          "label": "Act 2",
+          "short": "A Zombie moves and hits each turn",
+          "text": "Before combat, his strongest Zombie facing a Plant moves to the rightmost empty lane and does a Bonus Attack."
+        },
+        {
+          "label": "Act 3",
+          "short": "Zombie moves, grows, hits each turn",
+          "text": "Before combat, his strongest Zombie facing a Plant moves to the rightmost empty lane, gets +1/+1 and does a Bonus Attack."
+        }
+      ]
+    },
+    {
+      "id": "shrink-ray",
+      "hero": "Rustbolt",
+      "heroId": "Cyborg",
+      "side": "Zombies",
+      "name": "Shrink Ray",
+      "color": "#8a8f98",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Your new Plants get -1 Strength",
+          "text": "Plants you play or make get -1 Strength this turn."
+        },
+        {
+          "label": "Act 2",
+          "short": "Your new Plants get -1 Strength",
+          "text": "Plants you play or make get -1 Strength this turn."
+        },
+        {
+          "label": "Act 3",
+          "short": "Your new Plants get -2 Strength",
+          "text": "Plants you play or make get -2 Strength this turn."
+        }
+      ]
+    },
+    {
+      "id": "dance-off",
+      "hero": "Electric Boogaloo",
+      "heroId": "Disco",
+      "side": "Zombies",
+      "name": "Dance Off",
+      "color": "#e91e8c",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "His Zombies leave a 2/1 Dancer",
+          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, a 2/1 Backup Dancer appears. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
+        },
+        {
+          "label": "Act 2",
+          "short": "His Zombies leave a 2/3 Dancer",
+          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, a 2/3 Backup Dancer appears. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
+        },
+        {
+          "label": "Act 3",
+          "short": "His Zombies leave two 2/3 Dancers",
+          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, two 2/3 Backup Dancers appear. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
+        }
+      ]
+    },
+    {
+      "id": "witchs-familiar",
+      "hero": "Immorticia",
+      "heroId": "Witch",
+      "side": "Zombies",
+      "name": "Witch's Familiar",
+      "color": "#6c3483",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Her Zombies leave a 2/2 Zom-Bat",
+          "text": "Once a turn, when one of her Zombies is destroyed, a 2/2 Zom-Bat appears in a random lane. Zom-Bats made this way don't make more."
+        },
+        {
+          "label": "Act 2",
+          "short": "Her Zombies leave a 2/3 Zom-Bat",
+          "text": "When one of her Zombies is destroyed, a 2/3 Zom-Bat appears in a random lane. Zom-Bats made this way don't make more."
+        },
+        {
+          "label": "Act 3",
+          "short": "Her Zombies leave two 2/3 Zom-Bats",
+          "text": "When one of her Zombies is destroyed, 2/3 Zom-Bats appear in 2 random lanes. Zom-Bats made this way don't make more."
+        }
+      ]
+    },
+    {
+      "id": "teleport",
+      "hero": "Huge-Gigantacus",
+      "heroId": "HugeGigantacus",
+      "side": "Zombies",
+      "name": "Teleport",
+      "color": "#5aa832",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "A Zombie teleports every 2nd turn",
+          "text": "At the start of every other turn, his strongest Zombie in a lane with a Plant moves to an empty lane."
+        },
+        {
+          "label": "Act 2",
+          "short": "A Zombie teleports each turn",
+          "text": "At the start of each turn, his strongest Zombie in a lane with a Plant moves to an empty lane."
+        },
+        {
+          "label": "Act 3",
+          "short": "2 Zombies teleport each turn",
+          "text": "At the start of each turn, his two strongest Zombies in lanes with a Plant move to empty lanes."
+        }
+      ]
+    },
+    {
+      "id": "tantrum",
+      "hero": "The Smash",
+      "heroId": "Gargantuar",
+      "side": "Zombies",
+      "name": "Tantrum",
+      "color": "#9c5a22",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Tricks give his Zombies +1 Strength",
+          "text": "When you play a Trick, his Zombies get +1 Strength this turn."
+        },
+        {
+          "label": "Act 2",
+          "short": "Tricks give his Zombies +1 Strength",
+          "text": "When you play a Trick, his Zombies get +1 Strength this turn."
+        },
+        {
+          "label": "Act 3",
+          "short": "Tricks give his Zombies +2 Strength",
+          "text": "When you play a Trick, his Zombies get +2 Strength this turn."
+        }
+      ]
+    },
+    {
+      "id": "mutagen",
+      "hero": "Professor Brainstorm",
+      "heroId": "Professor",
+      "side": "Zombies",
+      "name": "Mutagen",
+      "color": "#7a3b9e",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "Hurt Zombies get +1 Strength",
+          "text": "When one of his Zombies is hurt, it gets +1 Strength."
+        },
+        {
+          "label": "Act 2",
+          "short": "Hurt Zombies get +2 Strength",
+          "text": "When one of his Zombies is hurt, it gets +2 Strength."
+        },
+        {
+          "label": "Act 3",
+          "short": "Hurt Zombies get +2 Strength",
+          "text": "When one of his Zombies is hurt, it gets +2 Strength."
+        }
+      ]
+    },
+    {
+      "id": "jet-pack",
+      "hero": "Z-Mech",
+      "heroId": "ZMech",
+      "side": "Zombies",
+      "name": "Jet Pack",
+      "color": "#e67e22",
+      "acts": [
+        {
+          "label": "Act 1",
+          "short": "One empty-lane Zombie: Overshoot 2",
+          "text": "Before combat, his strongest Zombie in a lane with no Plant gets Overshoot 2 this turn."
+        },
+        {
+          "label": "Act 2",
+          "short": "Empty-lane Zombies get Overshoot 2",
+          "text": "Before combat, each of his Zombies in a lane with no Plant gets Overshoot 2 this turn."
+        },
+        {
+          "label": "Act 3",
+          "short": "Empty-lane Zombies get Overshoot 3",
+          "text": "Before combat, each of his Zombies in a lane with no Plant gets Overshoot 3 this turn."
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": 0,
+      "name": "Misprinted Booster",
+      "story": "A broken vending machine has one booster pack left. The label says it is 100% mostly correct.",
+      "icon": "Sprites/UI/RunMap/minimap_icon_jewel_white.png",
+      "options": [
+        {
+          "title": "Open it",
+          "detail": "Choose 1 of 3 cards to add to your deck."
+        },
+        {
+          "title": "Fix the misprint",
+          "detail": "Remove 1 copy of a card from your deck."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Closed Taco Truck",
+      "story": "The taco truck is closed, but the grill is still warm. There might be leftovers!",
+      "icon": "Sprites/Relics/Icons/taco_discount.png",
+      "options": [
+        {
+          "title": "Eat the leftovers",
+          "detail": "Heal your Hero for 8."
+        },
+        {
+          "title": "Eat the suspicious taco",
+          "detail": "70% chance to heal your Hero for 11 and get +3 max Health. Otherwise, lose 6 Health."
+        },
+        {
+          "title": "Use your coupon",
+          "detail": "Heal your Hero for 12.",
+          "needs": "Taco Discount"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Back-Alley Practice Match",
+      "story": "A coach in a tracksuit wants a practice match. It's going to sting a little.",
+      "icon": "Sprites/UI/RunMap/target.png",
+      "options": [
+        {
+          "title": "Warm up",
+          "detail": "Lose 3 Health. Choose 1 of 3 Rare-or-better cards and get 2 copies."
+        },
+        {
+          "title": "Full contact",
+          "detail": "Lose 7 Health. Choose 1 of 3 Super-Rare or Legendary cards and get 2 copies."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Churro Van",
+      "story": "A van with no license plate is selling churros. They're rock hard, but every bag has a prize inside.",
+      "icon": "Sprites/Relics/Icons/power_harness.png",
+      "options": [
+        {
+          "title": "Buy a churro",
+          "detail": "Lose 6 Health. Choose 1 of 2 Uncommon relics."
+        },
+        {
+          "title": "Buy a dozen",
+          "detail": "Lose 10 Health. Choose 1 of 2 Rare or Super-Rare relics."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Forgotten Crypt",
+      "story": "A spooky voice in the crypt offers to help you forget a card. Or remember one twice as hard.",
+      "icon": "Sprites/Relics/Icons/ace_of_spades.png",
+      "options": [
+        {
+          "title": "Forget",
+          "detail": "Remove 1 or 2 copies of a card."
+        },
+        {
+          "title": "Remember",
+          "detail": "Lose 3 Health. Get 2 more copies of a card you added this run."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Relic Exchange",
+      "story": "A relic collector has set up shop on the sidewalk. He doesn't want gems, only relics.",
+      "icon": "Sprites/Relics/Icons/scales.png",
+      "options": [
+        {
+          "title": "Trade",
+          "detail": "Give up a relic. Then choose 1 of 2 new relics."
+        },
+        {
+          "title": "Scrap",
+          "detail": "Give up a relic. Heal your Hero for 15."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Cracked Cooler",
+      "story": "Someone left a cracked cooler on the curb. Something inside is knocking.",
+      "icon": "Sprites/Relics/Icons/never_melting_icecube.png",
+      "options": [
+        {
+          "title": "Force it open",
+          "detail": "Lose 5 Health. Get Never-Melting Icecube."
+        },
+        {
+          "title": "Let it thaw",
+          "detail": "Heal your Hero for 5."
+        },
+        {
+          "title": "Stabilize it",
+          "detail": "Heal your Hero for 8. Add a random card to your deck.",
+          "needs": "Never-Melting Icecube"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Rival at the Crossroads",
+      "story": "Your rival is blocking the road and wants a fight. Beat them for a big reward!",
+      "icon": "Sprites/UI/RunMap/star.png",
+      "options": [
+        {
+          "title": "Challenge them",
+          "detail": "Fight an Elite now. Win to earn Elite rewards."
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "heroId": "Penelopea",
+      "name": "Green Shadow",
+      "side": "Plants",
+      "classes": [
+        "Mega-Grow",
+        "Smarty"
+      ],
+      "unlock": "first",
+      "relic": "Green Bee"
+    },
+    {
+      "heroId": "NightCap",
+      "name": "Night cap",
+      "side": "Plants",
+      "classes": [
+        "Kabloom",
+        "Smarty"
+      ],
+      "unlock": "first",
+      "relic": "Narcoleptic Shrooms"
+    },
+    {
+      "heroId": "Chomper",
+      "name": "Chompzilla",
+      "side": "Plants",
+      "classes": [
+        "Mega-Grow",
+        "Solar"
+      ],
+      "unlock": "boss",
+      "relic": "Chomper Dentures"
+    },
+    {
+      "heroId": "Spudow",
+      "name": "Spudow",
+      "side": "Plants",
+      "classes": [
+        "Guardian",
+        "Kabloom"
+      ],
+      "unlock": "boss",
+      "relic": "Hot Potato"
+    },
+    {
+      "heroId": "Sunflower",
+      "name": "Solar Flare",
+      "side": "Plants",
+      "classes": [
+        "Kabloom",
+        "Solar"
+      ],
+      "unlock": "boss",
+      "relic": "Solar Corona"
+    },
+    {
+      "heroId": "WallKnight",
+      "name": "Wall-Knight",
+      "side": "Plants",
+      "classes": [
+        "Guardian",
+        "Solar"
+      ],
+      "unlock": "boss",
+      "relic": "Corpse Shell"
+    },
+    {
+      "heroId": "Citron",
+      "name": "Citron",
+      "side": "Plants",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "unlock": "boss",
+      "relic": "Capacitor"
+    },
+    {
+      "heroId": "Grass_Knuckles",
+      "name": "Grass Knuckles",
+      "side": "Plants",
+      "classes": [
+        "Mega-Grow",
+        "Guardian"
+      ],
+      "unlock": "boss",
+      "relic": "Protein Shake"
+    },
+    {
+      "heroId": "Scortchwood",
+      "name": "Captain Combustible",
+      "side": "Plants",
+      "classes": [
+        "Kabloom",
+        "Mega-Grow"
+      ],
+      "unlock": "boss",
+      "relic": "Powder Keg"
+    },
+    {
+      "heroId": "Rose",
+      "name": "Rose",
+      "side": "Plants",
+      "classes": [
+        "Smarty",
+        "Solar"
+      ],
+      "unlock": "boss",
+      "relic": "Eye of Spyris"
+    },
+    {
+      "heroId": "BetaCarrotina",
+      "name": "Beta-Carrotina",
+      "side": "Plants",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "unlock": "boss",
+      "relic": "Twin Carrots"
+    },
+    {
+      "heroId": "ShadowWeed",
+      "name": "Shadinere",
+      "side": "Plants",
+      "classes": [
+        "Mega-Grow",
+        "Smarty"
+      ],
+      "unlock": "start"
+    },
+    {
+      "heroId": "Cyborg",
+      "name": "Rustbolt",
+      "side": "Zombies",
+      "classes": [
+        "Hearty",
+        "Brainy"
+      ],
+      "unlock": "boss",
+      "relic": "Overclock Chip"
+    },
+    {
+      "heroId": "Professor",
+      "name": "Professor Brainstorm",
+      "side": "Zombies",
+      "classes": [
+        "Crazy",
+        "Brainy"
+      ],
+      "unlock": "boss",
+      "relic": "Pocket Watch"
+    },
+    {
+      "heroId": "Gargantuar",
+      "name": "The Smash",
+      "side": "Zombies",
+      "classes": [
+        "Hearty",
+        "Beastly"
+      ],
+      "unlock": "boss",
+      "relic": "Telephone Pole"
+    },
+    {
+      "heroId": "Impfinity",
+      "name": "Impfinity",
+      "side": "Zombies",
+      "classes": [
+        "Crazy",
+        "Sneaky"
+      ],
+      "unlock": "boss",
+      "relic": "Bug Zapper"
+    },
+    {
+      "heroId": "CptBrainz",
+      "name": "Super Brainz",
+      "side": "Zombies",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "unlock": "boss",
+      "relic": "Hero Cape"
+    },
+    {
+      "heroId": "Disco",
+      "name": "Electric Boogaloo",
+      "side": "Zombies",
+      "classes": [
+        "Beastly",
+        "Crazy"
+      ],
+      "unlock": "boss",
+      "relic": "Disco Ball"
+    },
+    {
+      "heroId": "BrainFreeze",
+      "name": "Brain Freeze",
+      "side": "Zombies",
+      "classes": [
+        "Sneaky",
+        "Beastly"
+      ],
+      "unlock": "boss",
+      "relic": "Snow Warning"
+    },
+    {
+      "heroId": "Witch",
+      "name": "Immorticia",
+      "side": "Zombies",
+      "classes": [
+        "Brainy",
+        "Beastly"
+      ],
+      "unlock": "boss",
+      "relic": "Atef Cone"
+    },
+    {
+      "heroId": "ZMech",
+      "name": "Z-Mech",
+      "side": "Zombies",
+      "classes": [
+        "Hearty",
+        "Crazy"
+      ],
+      "unlock": "boss",
+      "relic": "Missile Pod"
+    },
+    {
+      "heroId": "Neptuna",
+      "name": "Neptuna",
+      "side": "Zombies",
+      "classes": [
+        "Hearty",
+        "Sneaky"
+      ],
+      "unlock": "boss",
+      "relic": "Conch Shell"
+    },
+    {
+      "heroId": "HugeGigantacus",
+      "name": "Huge-Gigantacus",
+      "side": "Zombies",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "unlock": "boss",
+      "relic": "Mighty Flying Thing"
+    }
+  ]
+}

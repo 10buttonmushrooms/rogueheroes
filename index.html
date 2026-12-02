@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rogue Heroes</title>
+  <meta name="description" content="Cards, Heroes, relics, bosses, Elites and events.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-row">
+      <a class="title" href="#cards">Rogue Heroes</a>
+      <nav aria-label="Sections">
+        <a href="#cards" data-tab="cards">Cards</a>
+        <a href="#heroes" data-tab="heroes">Heroes</a>
+        <a href="#relics" data-tab="relics">Relics</a>
+        <a href="#bosses" data-tab="bosses">Bosses</a>
+        <a href="#elites" data-tab="elites">Elites</a>
+        <a href="#events" data-tab="events">Events</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 id="heading"></h1>
+    <p id="intro" class="intro"></p>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+      <span id="filters"></span>
+    </div>
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="list"></div>
+  </main>
+
+  <footer class="wrap foot">
+    Fan project. Not affiliated with EA or PopCap. Boss relic icons from game-icons.net (CC BY 3.0).
+  </footer>
+</body>
+</html>

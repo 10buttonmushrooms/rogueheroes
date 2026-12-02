@@ -1,0 +1,212 @@
+[
+ {
+  "id": 913,
+  "name": "Overgrowth",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow",
+   "Smarty"
+  ],
+  "rarity": "Legendary",
+  "type": "Superpower",
+  "cost": 1,
+  "tribes": [],
+  "text": "A Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>. Zombies here and next door get <span class=\"st\">-2 Strength</span>.",
+  "flavor": "Yesterday, it was growing by 2 feet. Now it&#x27;s a yard.",
+  "group": "Rogue Heroes cards"
+ },
+ {
+  "id": 910,
+  "name": "Sun Saint",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Token",
+  "type": "Fighter",
+  "cost": 7,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "Can only be planted in lane 3 and can&#x27;t be moved.<br>When a Plant or your Hero is hurt, it gets <b>Regenerating 2</b>.<br><b>When hurt:</b> Actually, please don&#x27;t do that.",
+  "flavor": "Everyone loves a good halo. Nobody asks what it&#x27;s holding shut.",
+  "attack": 1,
+  "health": 5,
+  "group": "Rogue Heroes cards"
+ },
+ {
+  "id": 911,
+  "name": "Hell Spawn",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Token",
+  "type": "Fighter",
+  "cost": 8,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>When this awakens:</b> Destroy all other Plants. Make Hell Brambles in the other lanes.<br><b>While this lives:</b> The Zombie Hero has <b>Burning 4</b>, Zombies have <b>Burning 2</b>, your Hero can&#x27;t be hurt, you can&#x27;t play cards, and Zombie Tricks are eaten. When you draw a card, this eats it and heals 3.<br>Damage to Hell Brambles hurts this instead. This and Hell Brambles can&#x27;t be bounced, or destroyed by <b>Deadly</b>, Zombot Sharktronic Sub or Supernova Gargantuar.",
+  "flavor": "So that&#x27;s what the halo was holding shut.",
+  "attack": 0,
+  "health": 55,
+  "group": "Rogue Heroes cards"
+ },
+ {
+  "id": 912,
+  "name": "Hell Bramble",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Token",
+  "type": "Fighter",
+  "cost": 0,
+  "tribes": [],
+  "text": "<b>Amphibious</b><br>Damage to this hurts the Hell Spawn instead.",
+  "flavor": "Don&#x27;t let it touch you.",
+  "attack": 0,
+  "health": 1,
+  "group": "Rogue Heroes cards"
+ },
+ {
+  "id": 10,
+  "name": "Peashooter",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Basic",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Peashooter"
+  ],
+  "text": "",
+  "flavor": "Started fighting Zombies in 2009... and never stopped.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "attack": 1,
+   "health": 1
+  }
+ },
+ {
+  "id": 137,
+  "name": "Snow Pea",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Basic",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Peashooter"
+  ],
+  "text": "When this hurts a Zombie, <b>Freeze</b> that Zombie.",
+  "flavor": "Learned everything he knows during the Great Freeze Tag Wars of &#x27;08.",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "health": 2
+  }
+ },
+ {
+  "id": 282,
+  "name": "Pear-Bean",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 0,
+  "tribes": [
+   "Bean",
+   "Fruit"
+  ],
+  "text": "<b>Amphibious</b>,<b>Team-Up</b>",
+  "flavor": "He&#x27;s part pear, part bean. Don&#x27;t ask how that came to be.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "name": "Pear Pal",
+   "cost": 2,
+   "attack": 2,
+   "health": 2,
+   "tribes": [
+    "Fruit"
+   ]
+  }
+ },
+ {
+  "id": 473,
+  "name": "Half-Banana",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Basic",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "When played: <b>Conjure</b> a Fruit.",
+  "flavor": "Have you met my better half? She&#x27;s around here somewhere.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "cost": 2,
+   "text": "<b>When destroyed:</b> All Fruits in your hand get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+   "rarity": "Uncommon"
+  }
+ },
+ {
+  "id": 430,
+  "name": "Lava Guava",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Rare",
+  "type": "Trick",
+  "cost": 2,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "All Zombies get <b>Burning 1</b> for as many turns as you have cards in your hand.",
+  "flavor": "I try to stay cool, I really do. But Zombies! Man, they make me blow my top!",
+  "group": "Changed cards",
+  "was": {
+   "cost": 4,
+   "text": "Do 2 damage to each Zombie here and next door.<br>If played on the Ground, make <b>Hot Lava</b> here."
+  }
+ },
+ {
+  "id": 575,
+  "name": "Lightspeed Seed",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Superpower",
+  "type": "Superpower",
+  "cost": 1,
+  "tribes": [
+   "Seed"
+  ],
+  "text": "<b>Conjure</b> two Tricks. They cost <span class=\"st\">1 Sun</span> less.",
+  "flavor": "Make the jump to light seed.",
+  "group": "Changed cards",
+  "was": {
+   "text": "<b>Conjure</b> two Tricks."
+  }
+ }
+]
