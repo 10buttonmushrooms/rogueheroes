@@ -146,9 +146,7 @@ function relicHtml(r) {
     <div>
       <h3>${esc(r.name)}</h3>
       <div class="line">${esc(r.rarity)} · ${runs}${from}</div>
-      ${text}
-      ${r.when ? `<p class="when">When: ${esc(r.when)}</p>` : ""}
-    </div>
+      ${text}    </div>
   </div>`;
 }
 
@@ -158,7 +156,7 @@ function drawRelics(f, q) {
   const list = data.logic.relics.filter((r) =>
     (!side || r.side === side || r.side === "Both") &&
     (!f.kind || (f.kind === "Elite" ? isElite(r) : r.kind === f.kind)) &&
-    matches([r.name, r.plant, r.zombie, r.when, r.hero, r.rarity].join(" "), q));
+    matches([r.name, r.plant, r.zombie, r.hero, r.rarity].join(" "), q));
   const groups = [
     ["Relics", list.filter((r) => r.kind === "Normal")],
     ["Elite relics", list.filter(isElite)],
