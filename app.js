@@ -34,7 +34,7 @@ const SECTIONS = {
   },
   relics: {
     title: "Relics",
-    intro: "Relics last for the whole run.",
+    intro: "",
     filters: () => [
       ["side", "Plant and Zombie runs", ["Plant runs", "Zombie runs"]],
       ["kind", "All relics", ["Normal", "Elite", "Boss"]],
