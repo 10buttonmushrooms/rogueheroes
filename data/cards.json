@@ -35,42 +35,6 @@
   "group": "Rogue Heroes cards"
  },
  {
-  "id": 911,
-  "name": "Hell Spawn",
-  "faction": "Plants",
-  "classes": [
-   "Solar"
-  ],
-  "rarity": "Token",
-  "type": "Fighter",
-  "cost": 8,
-  "tribes": [
-   "Flower"
-  ],
-  "text": "<b>When this awakens:</b> Destroy all other Plants. Make Hell Brambles in the other lanes.<br><b>While this lives:</b> The Zombie Hero has <b>Burning 4</b>, Zombies have <b>Burning 2</b>, your Hero can&#x27;t be hurt, you can&#x27;t play cards, and Zombie Tricks are eaten. When you draw a card, this eats it and heals 3.<br>Damage to Hell Brambles hurts this instead. This and Hell Brambles can&#x27;t be bounced, or destroyed by <b>Deadly</b>, Zombot Sharktronic Sub or Supernova Gargantuar.",
-  "flavor": "So that&#x27;s what the halo was holding shut.",
-  "attack": 0,
-  "health": 55,
-  "group": "Rogue Heroes cards"
- },
- {
-  "id": 912,
-  "name": "Hell Bramble",
-  "faction": "Plants",
-  "classes": [
-   "Solar"
-  ],
-  "rarity": "Token",
-  "type": "Fighter",
-  "cost": 0,
-  "tribes": [],
-  "text": "<b>Amphibious</b><br>Damage to this hurts the Hell Spawn instead.",
-  "flavor": "Don&#x27;t let it touch you.",
-  "attack": 0,
-  "health": 1,
-  "group": "Rogue Heroes cards"
- },
- {
   "id": 10,
   "name": "Peashooter",
   "faction": "Plants",
