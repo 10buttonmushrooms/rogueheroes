@@ -969,22 +969,22 @@
       "hero": "Brain Freeze",
       "heroId": "BrainFreeze",
       "side": "Zombies",
-      "title": "Abominable Snow",
+      "title": "Flash Freeze",
       "acts": [
         {
           "label": "Act 1 Boss",
-          "short": "Anything Frozen is destroyed",
-          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 1. When a Plant hurts him, it gets Chilled 2."
+          "short": "A hurt Plant is Frozen",
+          "text": "When a Plant is hurt, it is Frozen. When a Plant hurts him, it gets Chilled 1. When a Plant is Frozen, it takes 2 damage."
         },
         {
           "label": "Act 2 Boss",
-          "short": "Anything Frozen is destroyed",
-          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 2. When a Plant hurts him, it gets Chilled 2."
+          "short": "A hurt Plant is Frozen",
+          "text": "When a Plant is hurt, it is Frozen. When a Plant hurts him, it gets Chilled 1. When a Plant is Frozen, it takes 3 damage."
         },
         {
           "label": "Final Boss",
-          "short": "Anything Frozen is destroyed",
-          "text": "Anything that gets Frozen is destroyed. At the start of turn, all Plants get Chilled 2. When a Plant hurts him, it gets Chilled 2."
+          "short": "A hurt Plant is Frozen",
+          "text": "When a Plant is hurt, it is Frozen. When a Plant hurts him, it gets Chilled 2. When a Plant is Frozen, it takes 3 damage."
         }
       ],
       "relic": "Snow Warning"
