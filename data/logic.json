@@ -624,7 +624,7 @@
         {
           "label": "Act 1 Boss",
           "short": "Each new Zombie costs you Brains",
-          "text": "His new Plants have Barrier until the next turn starts. When Tricks begin, you lose 2 Brains for each Zombie you made or played this turn."
+          "text": "His new Plants have Barrier until the next turn starts. When Tricks begin, you lose 1 Brain for each Zombie you made or played this turn."
         },
         {
           "label": "Act 2 Boss",
@@ -649,7 +649,7 @@
         {
           "label": "Act 1 Boss",
           "short": "Your Zombies are always Burning",
-          "text": "All Zombies have Burning 2. She starts with +1 Sun."
+          "text": "All Zombies have Burning 1. She starts with +1 Sun."
         },
         {
           "label": "Act 2 Boss",
@@ -749,7 +749,7 @@
         {
           "label": "Act 1 Boss",
           "short": "Her Plants come in twos",
-          "text": "When she plays or makes a Plant, a 2/1 copy of it appears in a random lane."
+          "text": "When she plays or makes a Plant, a 1/1 copy of it appears in a random lane."
         },
         {
           "label": "Act 2 Boss",
@@ -838,31 +838,6 @@
         }
       ],
       "relic": "Eye of Spyris"
-    },
-    {
-      "id": "nightcap",
-      "hero": "Night cap",
-      "heroId": "NightCap",
-      "side": "Plants",
-      "title": "Noxious Fumes",
-      "acts": [
-        {
-          "label": "Act 1 Boss",
-          "short": "Toxic fumes confuse Zombies",
-          "text": "Zombie abilities, Tricks and Environments have a 25% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
-        },
-        {
-          "label": "Act 2 Boss",
-          "short": "Toxic fumes confuse Zombies",
-          "text": "Zombie abilities, Tricks and Environments have a 33% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
-        },
-        {
-          "label": "Final Boss",
-          "short": "Toxic fumes confuse Zombies",
-          "text": "Zombie abilities, Tricks and Environments have a 50% chance to fail. When something fails, she makes 2 random Mushrooms in random lanes and gives all Zombies Poisoned 1."
-        }
-      ],
-      "relic": "Narcoleptic Shrooms"
     },
     {
       "id": "smash",
@@ -1013,31 +988,6 @@
         }
       ],
       "relic": "Snow Warning"
-    },
-    {
-      "id": "superbrainz",
-      "hero": "Super Brainz",
-      "heroId": "CptBrainz",
-      "side": "Zombies",
-      "title": "Brainmobile",
-      "acts": [
-        {
-          "label": "Act 1 Boss",
-          "short": "His Zombies have Anti-Hero",
-          "text": "All Zombies have Anti-Hero 2. Start of turn: he gains a Smoke Bomb that costs 0."
-        },
-        {
-          "label": "Act 2 Boss",
-          "short": "His Zombies have Anti-Hero",
-          "text": "All Zombies have Anti-Hero 3. Start of turn: he gains a Smoke Bomb that costs 0."
-        },
-        {
-          "label": "Final Boss",
-          "short": "His Zombies have Anti-Hero",
-          "text": "All Zombies have Anti-Hero 4. Start of turn: he gains a Smoke Bomb that costs 0."
-        }
-      ],
-      "relic": "Hero Cape"
     },
     {
       "id": "rustbolt",
@@ -1467,31 +1417,6 @@
       ]
     },
     {
-      "id": "cold-snap",
-      "hero": "Brain Freeze",
-      "heroId": "BrainFreeze",
-      "side": "Zombies",
-      "name": "Cold Snap",
-      "color": "#7fc8f8",
-      "acts": [
-        {
-          "label": "Act 1",
-          "short": "Best Plant is Frozen every 2nd turn",
-          "text": "At the start of every other turn, your strongest Plant is Frozen."
-        },
-        {
-          "label": "Act 2",
-          "short": "Your best Plant is Frozen each turn",
-          "text": "At the start of each turn, your strongest Plant is Frozen."
-        },
-        {
-          "label": "Act 3",
-          "short": "Best Plant Frozen, 2 can't attack",
-          "text": "At the start of each turn, your strongest Plant is Frozen, and your two strongest Plants can't attack this turn."
-        }
-      ]
-    },
-    {
       "id": "carried-away",
       "hero": "Super Brainz",
       "heroId": "CptBrainz",
@@ -1538,56 +1463,6 @@
           "label": "Act 3",
           "short": "Your new Plants get -2 Strength",
           "text": "Plants you play or make get -2 Strength this turn."
-        }
-      ]
-    },
-    {
-      "id": "dance-off",
-      "hero": "Electric Boogaloo",
-      "heroId": "Disco",
-      "side": "Zombies",
-      "name": "Dance Off",
-      "color": "#e91e8c",
-      "acts": [
-        {
-          "label": "Act 1",
-          "short": "His Zombies leave a 2/1 Dancer",
-          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, a 2/1 Backup Dancer appears. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
-        },
-        {
-          "label": "Act 2",
-          "short": "His Zombies leave a 2/3 Dancer",
-          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, a 2/3 Backup Dancer appears. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
-        },
-        {
-          "label": "Act 3",
-          "short": "His Zombies leave two 2/3 Dancers",
-          "text": "When one of his Zombies is destroyed, he heals 1. If it wasn't a Backup Dancer, two 2/3 Backup Dancers appear. Dancers made this way don't heal him. His Zombies that arrive with 1 Strength have Bullseye."
-        }
-      ]
-    },
-    {
-      "id": "witchs-familiar",
-      "hero": "Immorticia",
-      "heroId": "Witch",
-      "side": "Zombies",
-      "name": "Witch's Familiar",
-      "color": "#6c3483",
-      "acts": [
-        {
-          "label": "Act 1",
-          "short": "Her Zombies leave a 2/2 Zom-Bat",
-          "text": "Once a turn, when one of her Zombies is destroyed, a 2/2 Zom-Bat appears in a random lane. Zom-Bats made this way don't make more."
-        },
-        {
-          "label": "Act 2",
-          "short": "Her Zombies leave a 2/3 Zom-Bat",
-          "text": "When one of her Zombies is destroyed, a 2/3 Zom-Bat appears in a random lane. Zom-Bats made this way don't make more."
-        },
-        {
-          "label": "Act 3",
-          "short": "Her Zombies leave two 2/3 Zom-Bats",
-          "text": "When one of her Zombies is destroyed, 2/3 Zom-Bats appear in 2 random lanes. Zom-Bats made this way don't make more."
         }
       ]
     },
@@ -1849,6 +1724,7 @@
         "Smarty"
       ],
       "unlock": "first",
+      "held": true,
       "relic": "Narcoleptic Shrooms"
     },
     {
@@ -2013,6 +1889,7 @@
         "Sneaky"
       ],
       "unlock": "boss",
+      "held": true,
       "relic": "Hero Cape"
     },
     {

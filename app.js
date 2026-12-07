@@ -112,9 +112,9 @@ function heroHtml(h) {
   const more = data.heroes[h.heroId] || { description: "", superpowers: [] };
   const where = h.side === "Plants" ? "a Zombie run" : "a Plant run";
   const get = h.unlock === "start" ? "You have this Hero from the start."
-    : h.unlock === "first" ? `You can pick this Hero for your first run, or beat it as a boss on ${where}.`
-    : `Beat this Hero as a boss on ${where}.`;
-  const relic = h.relic ? ` Beating it gives <a href="#relics?q=${encodeURIComponent(h.relic)}">${esc(h.relic)}</a> for the rest of that run.` : "";
+    : h.unlock === "first" ? (h.held ? "You can pick this Hero for your first run." : `You can pick this Hero for your first run, or beat it as a boss on ${where}.`)
+    : h.held ? "This Hero can't be unlocked for now." : `Beat this Hero as a boss on ${where}.`;
+  const relic = h.relic && !h.held ?` Beating it gives <a href="#relics?q=${encodeURIComponent(h.relic)}">${esc(h.relic)}</a> for the rest of that run.` : "";
   return `<div class="hero">
     <img src="img/heroes/${esc(h.heroId)}.png" alt="" loading="lazy">
     <div class="main">

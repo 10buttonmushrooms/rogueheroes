@@ -16,6 +16,26 @@
   "group": "Rogue Heroes cards"
  },
  {
+  "id": 914,
+  "name": "Pear-Bean",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 0,
+  "tribes": [
+   "Bean",
+   "Fruit"
+  ],
+  "text": "<b>Amphibious</b>,<b>Team-Up</b>",
+  "flavor": "He&#x27;s part pear, part bean. Don&#x27;t ask how that came to be.",
+  "attack": 1,
+  "health": 1,
+  "group": "Rogue Heroes cards"
+ },
+ {
   "id": 910,
   "name": "Sun Saint",
   "faction": "Plants",
@@ -41,7 +61,7 @@
   "classes": [
    "Mega-Grow"
   ],
-  "rarity": "Basic",
+  "rarity": "Uncommon",
   "type": "Fighter",
   "cost": 1,
   "tribes": [
@@ -54,7 +74,8 @@
   "group": "Changed cards",
   "was": {
    "attack": 1,
-   "health": 1
+   "health": 1,
+   "rarity": "Basic"
   }
  },
  {
@@ -64,7 +85,7 @@
   "classes": [
    "Smarty"
   ],
-  "rarity": "Basic",
+  "rarity": "Uncommon",
   "type": "Fighter",
   "cost": 2,
   "tribes": [
@@ -76,36 +97,8 @@
   "health": 4,
   "group": "Changed cards",
   "was": {
-   "health": 2
-  }
- },
- {
-  "id": 282,
-  "name": "Pear-Bean",
-  "faction": "Plants",
-  "classes": [
-   "Smarty"
-  ],
-  "rarity": "Uncommon",
-  "type": "Fighter",
-  "cost": 0,
-  "tribes": [
-   "Bean",
-   "Fruit"
-  ],
-  "text": "<b>Amphibious</b>,<b>Team-Up</b>",
-  "flavor": "He&#x27;s part pear, part bean. Don&#x27;t ask how that came to be.",
-  "attack": 1,
-  "health": 1,
-  "group": "Changed cards",
-  "was": {
-   "name": "Pear Pal",
-   "cost": 2,
-   "attack": 2,
    "health": 2,
-   "tribes": [
-    "Fruit"
-   ]
+   "rarity": "Basic"
   }
  },
  {
@@ -115,7 +108,7 @@
   "classes": [
    "Mega-Grow"
   ],
-  "rarity": "Basic",
+  "rarity": "Uncommon",
   "type": "Fighter",
   "cost": 1,
   "tribes": [
@@ -128,8 +121,99 @@
   "group": "Changed cards",
   "was": {
    "cost": 2,
-   "text": "<b>When destroyed:</b> All Fruits in your hand get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
-   "rarity": "Uncommon"
+   "text": "<b>When destroyed:</b> All Fruits in your hand get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>."
+  }
+ },
+ {
+  "id": 250,
+  "name": "Mini-Ninja",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Professional",
+   "Imp"
+  ],
+  "text": "<b>Anti-Hero 2</b>",
+  "flavor": "His motto: Walk softly and carry a big nunchuck.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 482,
+  "name": "Kitchen Sink Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Professional",
+   "Mustache"
+  ],
+  "text": "<b>Bullseye</b>, <b>Frenzy</b>, <b>Armored 1</b>, <b>Overshoot 2</b>, <b>Anti-Hero 3</b>",
+  "flavor": "He&#x27;s got everything but the - no wait, he&#x27;s got that too.",
+  "attack": 3,
+  "health": 6,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 413,
+  "name": "Corn Dog",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Corn",
+   "Animal"
+  ],
+  "text": "<b>Amphibious</b>, <b>Hunt</b>",
+  "flavor": "Who&#x27;s a good vegetable? You are! Yes, you are!",
+  "attack": 3,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 495,
+  "name": "Overstuffed Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Gourmet",
+   "Mustache"
+  ],
+  "text": "<b>Hunt</b>. When this destroys a Plant and survives,<br>it heals to full and heals your Hero for 2.",
+  "flavor": "His cholesterol level is off the charts, and yet he seems to be in remarkably good Health.",
+  "attack": 4,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
   }
  },
  {
@@ -171,6 +255,2441 @@
   "group": "Changed cards",
   "was": {
    "text": "<b>Conjure</b> two Tricks."
+  }
+ },
+ {
+  "id": 5,
+  "name": "Conehead",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Professional"
+  ],
+  "text": "<b>Armored 1</b>",
+  "flavor": "Almost went out with a lampshade on his head. Thought better of it.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 7,
+  "name": "Smashing Pumpkin",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Squash"
+  ],
+  "text": "",
+  "flavor": "Sure, he and Squash are pals. But there&#x27;s always an undercurrent of competition between them.",
+  "attack": 6,
+  "health": 6,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 9,
+  "name": "Pismashio",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Nut"
+  ],
+  "text": "<b>Team-Up</b>",
+  "flavor": "I&#x27;m a kind of ice cream! Sort of!",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 11,
+  "name": "Squash",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 5,
+  "tribes": [
+   "Squash"
+  ],
+  "text": "Destroy a Zombie.",
+  "flavor": "Has a bad case of Resting Squash Face.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 12,
+  "name": "Bungee Plumber",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 1,
+  "tribes": [
+   "Professional",
+   "Mustache"
+  ],
+  "text": "Do 2 damage.",
+  "flavor": "Likes: Plumbing and adventure sports. Dislikes: Belts.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 19,
+  "name": "Cabbage-Pult",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Leafy"
+  ],
+  "text": "<b>When played on Heights:</b><br>This gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+  "flavor": "Coleslaw from above!",
+  "attack": 2,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 20,
+  "name": "Grow-Shroom",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "<b>When played:</b><br>Another Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+  "flavor": "She&#x27;s always bringing out the best in others.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 22,
+  "name": "Medic",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Professional"
+  ],
+  "text": "<b>When played:</b> Heal 4.",
+  "flavor": "It&#x27;s hard keeping Zombies on their feet. It&#x27;s harder keeping feet on the Zombies.",
+  "attack": 3,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 23,
+  "name": "Fishy Imp",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Imp",
+   "Pet"
+  ],
+  "text": "<b>Amphibious</b>",
+  "flavor": "Throws the *best* pool parties.",
+  "attack": 3,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 28,
+  "name": "Imp",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Imp"
+  ],
+  "text": "",
+  "flavor": "He&#x27;s proficient in Zombie judo and Zombie karate. He also plays the Melodica.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 30,
+  "name": "Smoosh-Shroom",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "",
+  "flavor": "If I had a hammer... Wait a sec... I AM a hammer!",
+  "attack": 5,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 35,
+  "name": "Zapricot",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "",
+  "flavor": "Some say that Zombies aren&#x27;t easily shocked. I beg to differ.",
+  "attack": 4,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 36,
+  "name": "Berry Blast",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 2,
+  "tribes": [
+   "Berry"
+  ],
+  "text": "Do 3 damage.",
+  "flavor": "Vicious AND nutritious.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 40,
+  "name": "Flourish",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "Draw two cards.",
+  "flavor": "Call it a growth spurt.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 41,
+  "name": "Fertilize",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [],
+  "text": "A Plant gets <span class=\"st\">+4 Strength</span>/<span class=\"st\">+4 Health</span>.",
+  "flavor": "Stinky, sure, but powerful stuff. Ask any Plant.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 45,
+  "name": "Cattail",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Animal"
+  ],
+  "text": "<b>Amphibious</b>",
+  "flavor": "My secret weapon? It&#x27;s my cute little hat!",
+  "attack": 3,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 51,
+  "name": "Fun-Dead Raiser",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [
+   "Party"
+  ],
+  "text": "Draw two cards.",
+  "flavor": "Pledge now and get two Zombies plus a free tote bag.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 52,
+  "name": "Drum Major",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Dancing",
+   "Sports"
+  ],
+  "text": "",
+  "flavor": "Recently promoted from Drum Minor.",
+  "attack": 4,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 60,
+  "name": "Locust Swarm",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 5,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "Destroy a Plant.",
+  "flavor": "A plague upon your lawns!",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 62,
+  "name": "Dolphin Rider",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "<b>Amphibious</b>",
+  "flavor": "The dolphin is also a Zombie.",
+  "attack": 3,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 67,
+  "name": "Cuckoo Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "",
+  "flavor": "He always knows what time it is. CRAZY TIME!",
+  "attack": 4,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 77,
+  "name": "Wall-Nut",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Nut"
+  ],
+  "text": "<b>Team-Up</b>",
+  "flavor": "Works well with others. Says so, right there on his resume.",
+  "attack": 0,
+  "health": 6,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 89,
+  "name": "Sting Bean",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Bean",
+   "Peashooter"
+  ],
+  "text": "<b>Amphibious</b>, <b>Bullseye</b>, <b>Team-Up</b>",
+  "flavor": "I try to warn them, &#x27;This is going to sting.&#x27; But the Zombies, they never listen.",
+  "attack": 1,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 92,
+  "name": "Spineapple",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "<b>When played:</b> Plants with no Strength get <span class=\"st\">+2 Strength</span>.",
+  "flavor": "Don&#x27;t let his gruff exterior fool you. He&#x27;s always looking out for the little guy.",
+  "attack": 0,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 100,
+  "name": "Buff-Shroom",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "<b>When played:</b> All Mushrooms get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+  "flavor": "You might know him from his wildly popular series of workout videos called &quot;30 Days to a Buff-Shroom Body.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 107,
+  "name": "Seedling",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Seed"
+  ],
+  "text": "<b>Start of Turn:</b> This transforms into a random Plant that costs <span class=\"st\">6 Sun</span> or less.",
+  "flavor": "It&#x27;s the tiny seed of a... nobody actually knows.",
+  "attack": 0,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 113,
+  "name": "Repeater",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Peashooter"
+  ],
+  "text": "<b>Double Strike</b>",
+  "flavor": "Yes! Yes! Let&#x27;s do this! Let&#x27;s do this!",
+  "attack": 2,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 114,
+  "name": "Torchwood",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Tree"
+  ],
+  "text": "<b>Team-Up</b><br>Peas behind this get <span class=\"st\">+2 Strength</span>.",
+  "flavor": "Feel the burn, I COMMAND YOU!",
+  "attack": 0,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 131,
+  "name": "Snowdrop",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "This gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span> when a Zombie is frozen.",
+  "flavor": "Zombies are always looking at her with a frozen expression.",
+  "attack": 1,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 133,
+  "name": "Threepeater",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Peashooter"
+  ],
+  "text": "This attacks here and next door.",
+  "flavor": "My favorite number is 5.",
+  "attack": 1,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 147,
+  "name": "Sunflower",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>Team-Up</b><br><b>Start of Turn:</b> You get <span class=\"st\">+1 Sun</span> this turn.",
+  "flavor": "Not to brag, but I&#x27;m pretty much your basic franchise-founding superstar.",
+  "attack": 0,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 149,
+  "name": "Mixed Nuts",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Nut"
+  ],
+  "text": "<b>When played:</b> This gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span> if there&#x27;s a Plant with <b>Team-Up</b> here.",
+  "flavor": "They work hard but they also like to party. That&#x27;s them in a nutshell.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 168,
+  "name": "Paparazzi Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Professional",
+   "Party"
+  ],
+  "text": "This gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> when you play a Trick.",
+  "flavor": "Why is everyone always screaming and running away in his photos?",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 177,
+  "name": "Lurch for Lunch",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 2,
+  "tribes": [
+   "Gourmet"
+  ],
+  "text": "A Zombie does a Bonus Attack.",
+  "flavor": "Will work overtime for food.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 189,
+  "name": "Rolling Stone",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 1,
+  "tribes": [],
+  "text": "Destroy a Plant with <span class=\"st\">2 Strength</span> or less.",
+  "flavor": "Gives new meaning to the phrase &quot;rock n&#x27; roll&quot;.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 200,
+  "name": "Team Mascot",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Sports",
+   "Imp"
+  ],
+  "text": "<b>Start of turn:</b> All Sports Zombies get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+  "flavor": "Say what you will about the costume - Zombie morale has never been better.",
+  "attack": 1,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 205,
+  "name": "Pied Piper",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Dancing",
+   "Pet"
+  ],
+  "text": "<b>Gravestone</b><br><b>When revealed:</b> Plants here get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+  "flavor": "He was told that playing the pipe would summon raccoons. But whatevs.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 208,
+  "name": "Zookeeper",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Pet",
+   "Professional"
+  ],
+  "text": "When you play a Pet, all Pets get <span class=\"st\">+1 Strength</span>.",
+  "flavor": "Snaaaaake!",
+  "attack": 1,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 223,
+  "name": "Flamenco Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Dancing"
+  ],
+  "text": "<b>When played:</b> Do 2 damage to the Plant Hero for each Dancing Zombie.",
+  "flavor": "Also enjoys dancing the rumba, tango, and the Hokey Pokey.",
+  "attack": 3,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 224,
+  "name": "Disco Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Dancing"
+  ],
+  "text": "<b>When played:</b> Make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Backup Dancer.",
+  "flavor": "Disco is undead.",
+  "attack": 3,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 239,
+  "name": "Smelly Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "<b>Gravestone</b>, <b>Deadly</b>",
+  "flavor": "Casual acquaintances don&#x27;t understand where his pets are. They don&#x27;t realize that stinkflies can be such tender little friends.",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 287,
+  "name": "Backup Dancer",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Dancing",
+   "Mustache"
+  ],
+  "text": "",
+  "flavor": "Spent six years perfecting his art at the Chewliard School for the Performing Arts.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 321,
+  "name": "Smoke Bomb",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Uncommon",
+  "type": "Trick",
+  "cost": 1,
+  "tribes": [],
+  "text": "Move a Zombie. It gets <span class=\"st\">+1 Strength</span>.",
+  "flavor": "Good for eluding the enemy. Bad for the lungs.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 326,
+  "name": "Weenie Beanie",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Bean"
+  ],
+  "text": "",
+  "flavor": "Prefers to be called &quot;Vertically Challenged Beanie.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 328,
+  "name": "Captain Flameface",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Mustache",
+   "Pirate"
+  ],
+  "text": "All Pirates have <b>Strikethrough</b>.",
+  "flavor": "You get your beard caught in the toaster ONE time, and it&#x27;s all anyone can talk about...",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 347,
+  "name": "Small-Nut",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Nut"
+  ],
+  "text": "",
+  "flavor": "A violin virtuoso, Small-Nut began taking lessons when he was still in the shell.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 348,
+  "name": "Button Mushroom",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "",
+  "flavor": "Everyone&#x27;s always telling her, &quot;You&#x27;re cute as a button!&quot; But she&#x27;s not just cute. She&#x27;s smart and funny too.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 349,
+  "name": "Bellflower",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "",
+  "flavor": "She wants to be friends with Snowdrop soooo badly, but she feels like she&#x27;s always getting the cold shoulder.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 350,
+  "name": "Cardboard Robot Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Science"
+  ],
+  "text": "",
+  "flavor": "He&#x27;s Rustbolt&#x27;s biggest fan.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 351,
+  "name": "Baseball Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Sports"
+  ],
+  "text": "",
+  "flavor": "Home run. Running for your home. It&#x27;s all the same to him.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 352,
+  "name": "Skunk Punk",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Uncommon",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "",
+  "flavor": "Smelly Zombie is the only Zombie who really gets him, you know?",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Basic"
+  }
+ },
+ {
+  "id": 402,
+  "name": "Regifting Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Party",
+   "Pirate"
+  ],
+  "text": "<b>When played:</b> <b>Conjure</b> a Zombie, and it gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>. The Plant player <b>Conjures</b> a Plant, and that Plant gets <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+  "flavor": "Regifting: Is it really an embarrassing social faux pas? Or is it just good ol&#x27; recycling?",
+  "attack": 3,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 403,
+  "name": "Jack O' Lantern",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Squash"
+  ],
+  "text": "<b>Strikethrough</b><br>This gets <span class=\"st\">+1 Strength</span> when it hurts the Zombie Hero.",
+  "flavor": "I just love to get Zombies all fired up. If you catch my drift.",
+  "attack": 2,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 405,
+  "name": "Turkey Rider",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Imp",
+   "Pet"
+  ],
+  "text": "<b>When destroyed:</b> Gain a <b>Leftovers</b>.",
+  "flavor": "He insists that, as far as modes of transportation go, turkeys outperform dolphins, walruses, and kangaroos any day.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 408,
+  "name": "Trick-or-Treater",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Gourmet",
+   "Party"
+  ],
+  "text": "<b>Gravestone</b><br>When you play your first Trick each turn, <b>Conjure</b> a <b>Treat</b>.",
+  "flavor": "Trick or treat? He is haunted by that question - and by an answer that continues to elude him.",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 409,
+  "name": "Jolly Holly",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Leafy",
+   "Berry"
+  ],
+  "text": "<b>Amphibious</b><br><b>When played:</b> <b>Freeze</b> Zombies next door.",
+  "flavor": "No exaggeration, she is ALWAYS in a great mood. Even when fighting Zombies. &quot;What&#x27;s not to love about saving the world?&quot; she says.",
+  "attack": 4,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 410,
+  "name": "Mayflower",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>Amphibious</b><br>When this hurts the Zombie Hero, <b>Conjure</b> a Corn, Squash, or Bean.",
+  "flavor": "Do April showers bring Mayflowers? My goodness, isn&#x27;t that a personal question!",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 411,
+  "name": "Red Stinger",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>Team-Up</b><br><b>When played behind a Plant:</b> This becomes <span class=\"st\">7 Strength</span>/<span class=\"st\">3 Health</span>.",
+  "flavor": "I do stretching exercises every morning,&quot; he says. &quot;It&#x27;s important to stay physically and mentally nimble.",
+  "attack": 3,
+  "health": 7,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 423,
+  "name": "Health-Nut",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Nut"
+  ],
+  "text": "This attacks using its <span class=\"st\">Health</span> instead of its <span class=\"st\">Strength</span>.",
+  "flavor": "He always skips leg day.",
+  "attack": 0,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 424,
+  "name": "Pear Cub",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Fruit",
+   "Animal"
+  ],
+  "text": "<b>Amphibious</b><br><b>When destroyed:</b> Make a <span class=\"st\">5 Strength</span>/<span class=\"st\">4 Health</span> Grizzly Pear with <b>Amphibious</b> here and all Fruit Plants get <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span>.",
+  "flavor": "So cute and cuddly and... wait, what&#x27;s that growling sound?",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 426,
+  "name": "Garlic",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Root"
+  ],
+  "text": "<b>Team-Up</b><br>When a Zombie hurts this, move that Zombie to the left. If it&#x27;s a Vimpire, destroy it.",
+  "flavor": "Vimpires. They&#x27;re the worst. I don&#x27;t like to use the word &#x27;hate&#x27; but yeah, I hate &#x27;em.",
+  "attack": 1,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 435,
+  "name": "Sonic Bloom",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>When played:</b> Do 1 damage to the Zombie Hero for each Plant.",
+  "flavor": "Victory faster than the speed of sound.",
+  "attack": 3,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 437,
+  "name": "Electric Blueberry",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Berry"
+  ],
+  "text": "<b>After combat here:</b> Do 6 damage to a random Zombie or the Zombie Hero.",
+  "flavor": "Does she strike a &quot;random&quot; Zombie with her lightning? Really? Or is she settling an old, unspoken score?",
+  "attack": 0,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 438,
+  "name": "High-Voltage Currant",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Berry"
+  ],
+  "text": "This gets <span class=\"st\">+1 Strength</span> when another Berry does damage.<br><b>When played:</b> <b>Conjure</b> a Berry.",
+  "flavor": "These trouble makers are just asking to get grounded.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 439,
+  "name": "Blooming Heart",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "When this does damage, it gets <span class=\"st\">+1 Strength</span>.",
+  "flavor": "Sometimes we hurt the ones we love. Blooming Heart knows this all too well.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 450,
+  "name": "Clique Peas",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Bean",
+   "Peashooter"
+  ],
+  "text": "<b>When played:</b> Shuffle two Clique Peas into your deck. For the rest of the game, all Clique Peas get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> and cost <span class=\"st\">+1 Sun</span>.",
+  "flavor": "On Wednesdays we wear sunglasses.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 451,
+  "name": "Lily of the Valley",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "When you play a Plant on the Heights, that Plant gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.",
+  "flavor": "She&#x27;s always trying to elevate her friends. She&#x27;s good like that.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 452,
+  "name": "Snake Grass",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Leafy",
+   "Animal"
+  ],
+  "text": "<b>Amphibious</b><br><b>Start of turn:</b> Make another Snake Grass in the lane to the right.",
+  "flavor": "Snakes. Why&#x27;d it have to be snakes?",
+  "attack": 4,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 459,
+  "name": "Sap-Fling",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Pinecone",
+   "Tree"
+  ],
+  "text": "<b>When played:</b> Make a <b>Sappy Place</b> Environment.",
+  "flavor": "He dates a lot of different branches, but nothing ever sticks.",
+  "attack": 5,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 466,
+  "name": "Spyris",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower",
+   "Root"
+  ],
+  "text": "<b>Amphibious</b><br>You can tap Gravestones to see which Zombies are hiding in them.",
+  "flavor": "You can&#x27;t hide anything from her. Don&#x27;t even try. She&#x27;ll get inside your HEAD.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 472,
+  "name": "Banana Split",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "<b>When destroyed:</b> Make two <b>Half-Bananas</b> next door.",
+  "flavor": "I don&#x27;t want to brag, but hanging out in a tub full of ice cream all day... not a bad gig if you can get it.",
+  "attack": 4,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 479,
+  "name": "Sun-Shroom",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "<b>Team-Up</b><br><b>Start of turn:</b> You get <span class=\"st\">+1 Sun</span> this turn and this transforms into a <b>Sunnier-Shroom</b>.",
+  "flavor": "Fun in the Sun? That&#x27;s for other Plants. I just make the stuff. I don&#x27;t actually enjoy it.",
+  "attack": 0,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 480,
+  "name": "Toadstool",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Mushroom",
+   "Animal"
+  ],
+  "text": "<b>When played:</b> Destroy a Zombie here with <span class=\"st\">4 Strength</span> or less.<br><b>Start of turn:</b> You get <span class=\"st\">+1 Sun</span> this turn.",
+  "flavor": "Toadstool can&#x27;t stand being idle. When there&#x27;s work to be done, she&#x27;s always the first to hop on it.",
+  "attack": 4,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 481,
+  "name": "Haunted Pumpking",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Squash"
+  ],
+  "text": "When played: The Zombie player <b>Conjures</b> a Monster.",
+  "flavor": "For generations, the Pumpkings have kept their realms safe from a terrible curse. Tonight, they finally face their greatest fear.",
+  "attack": 4,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 492,
+  "name": "Secret Agent",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 1,
+  "tribes": [
+   "Professional"
+  ],
+  "text": "<b>Bounce</b> a Zombie, and it gets <span class=\"st\">+3 Strength</span>/<span class=\"st\">+3 Health</span>.",
+  "flavor": "He likes his brains shaken, not stirred.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 493,
+  "name": "Synchronized Swimmer",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Dancing",
+   "Sports"
+  ],
+  "text": "<b>Amphibious</b><br><b>When played:</b> This Zombie copies the <span class=\"st\">Strength</span> and <span class=\"st\">Health</span> of another Zombie.",
+  "flavor": "It takes a lot of practice for two Zombies&#x27; heads to fall off at the exact same time.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 494,
+  "name": "Energy Drink Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Gourmet",
+   "Sports"
+  ],
+  "text": "<b>Frenzy</b><br><b>Start of Tricks:</b> This gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> and moves to a random lane.",
+  "flavor": "He can quit any time he wants.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 506,
+  "name": "Zombology Teacher",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Professional",
+   "Science"
+  ],
+  "text": "Zombie Tricks cost <span class=\"st\">1 Brains</span> less.",
+  "flavor": "If you don&#x27;t pay attention in class, you&#x27;ll never improve your brains...",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 507,
+  "name": "Thinking Cap",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 4,
+  "tribes": [
+   "Gourmet"
+  ],
+  "text": "<b>Conjure</b> two Superpowers.",
+  "flavor": "Only the best and brainiest University Zombies graduate to using full-fledged Superpowers.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 508,
+  "name": "Leprechaun Imp",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Imp"
+  ],
+  "text": "<b>When played:</b> Shuffle a <b>Pot of Gold</b> into your deck.",
+  "flavor": "When he offers to grant you a wish, do not wish for infinite wishes. It just doesn&#x27;t work like that.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 520,
+  "name": "Stupid Cupid",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Imp"
+  ],
+  "text": "<b>When played:</b> Do 1 damage to a Plant. That Plant has <span class=\"st\">0 Strength</span> this turn.",
+  "flavor": "What&#x27;s love got to do with it? Honestly, he has no idea.",
+  "attack": 4,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 521,
+  "name": "Gargantuar-Throwing Imp",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Imp"
+  ],
+  "text": "<b>When hurt:</b> Make a random Gargantuar that costs <span class=\"st\">5 Brains</span> in a random lane.",
+  "flavor": "When lifting a Gargantuar, always bend at the knees. He learned this the hard way.",
+  "attack": 1,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 530,
+  "name": "Going Viral",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [],
+  "text": "All Zombies get <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> and <b>Frenzy</b>.<br>Shuffle three Going Viral cards into your deck.<br>Draw a card.",
+  "flavor": "Though Zombies can&#x27;t get ill, this plague is totally sick.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 534,
+  "name": "Defensive End",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Sports",
+   "Gargantuar"
+  ],
+  "text": "<b>Armored 1</b><br>Plant Tricks cost <span class=\"st\">2 Sun</span> more.",
+  "flavor": "Someone once told him the best defense is a good offence. He disagrees. Da fence he like best is da one he SMASH through.",
+  "attack": 6,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 536,
+  "name": "Gargologist",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Science"
+  ],
+  "text": "Gargantuars cost <span class=\"st\">2 Brains</span> less.",
+  "flavor": "After years of studying Gargantuars in the wild, she&#x27;s dedicated herself to telling the world they&#x27;re just misunderstood gentle giants. So far, nobody&#x27;s buying it.",
+  "attack": 2,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 547,
+  "name": "Zombie High Diver",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Mustache",
+   "Sports"
+  ],
+  "text": "<b>Gravestone</b><br><b>When revealed on Heights:</b> This moves to the Water and gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span>.",
+  "flavor": "He used to be afraid of heights ... and water. True story.",
+  "attack": 3,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 548,
+  "name": "Imposter",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Mustache",
+   "Imp"
+  ],
+  "text": "<b>When destroyed:</b> <b>Conjure</b> a <span class=\"st\">1 Brains</span>-cost Imp. It gains a Mustache.",
+  "flavor": "It&#x27;s IMPossible to tell who he really is.",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 549,
+  "name": "Trapper Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Pet",
+   "Mustache"
+  ],
+  "text": "<b>Gravestone</b><br><b>When revealed:</b> Make a <b>Trapper Territory</b>.",
+  "flavor": "Purveyor of only the finest banana peel coats.",
+  "attack": 3,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 550,
+  "name": "Fire Rooster",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "This moves to a random lane when a Plant is played here.<br><b>When this enters a lane:</b> Do 1 damage to all Plants there.",
+  "flavor": "According to the Chinese Zodiac, it&#x27;s the year of the Fire Rooster. Crispy fried Plants for all your Zombies!",
+  "attack": 3,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 551,
+  "name": "Plucky Clover",
+  "faction": "Plants",
+  "classes": [
+   "Mega-Grow"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Leafy"
+  ],
+  "text": "<b>When played:</b> <b>Conjure</b> a Super-Rare card. Plucky Clover gets +<span class=\"st\">Strength</span> equal to that card&#x27;s cost.",
+  "flavor": "She&#x27;s a giver, no doubt. But she feels like she gets a lot out of it too.",
+  "attack": 2,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "text": "<b>When played:</b> <b>Conjure</b> an Event card. Plucky Clover gets +<span class=\"st\">Strength</span> equal to that card&#x27;s cost.",
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 552,
+  "name": "Hot Date",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "<b>When played:</b> Move a Zombie to this lane.<br><b>When destroyed:</b> Do 3 damage to a Zombie here.",
+  "flavor": "He&#x27;s a hot commodity on dating sites such as eGardening, Thatch.com, and OKTulip.",
+  "attack": 0,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 553,
+  "name": "Bonus Track Buckethead",
+  "faction": "Zombies",
+  "classes": [
+   "Hearty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Dancing"
+  ],
+  "text": "<b>Armored 1</b><br>Plants can&#x27;t do Bonus Attacks.",
+  "flavor": "He put all his favorite songs on that mixtape. If only he could find the right Zombie to give it to.",
+  "attack": 4,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 554,
+  "name": "Shamrocket",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [
+   "Leafy",
+   "Pinecone"
+  ],
+  "text": "Destroy a Zombie that has <span class=\"st\">4 Strength</span> or more.",
+  "flavor": "The bigger they are, the harder they go boom.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 555,
+  "name": "Sportacus",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Mushroom",
+   "Nut"
+  ],
+  "text": "When a Zombie Trick is played, do 2 damage to the Zombie Hero.",
+  "flavor": "I am Sportacus!",
+  "attack": 3,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 556,
+  "name": "Hippity Hop Gargantuar",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Pet",
+   "Gargantuar"
+  ],
+  "text": "<b>When played</b> and <b>When hurt:</b> Make a <b>Mystery Egg</b> in a random lane.",
+  "flavor": "Sometimes, what has been seen... can&#x27;t be unseen. This is one of those times.",
+  "attack": 6,
+  "health": 5,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 568,
+  "name": "King of the Grill",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 6,
+  "tribes": [
+   "Gourmet",
+   "Gargantuar"
+  ],
+  "text": "<b>Frenzy</b><br>When a Gargantuar destroys a Plant, <b>Conjure</b> a Gargantuar card.",
+  "flavor": "Chillin&#x27; beside the ol&#x27; backyard grill, cookin&#x27; up some brains, hangin&#x27; with his zombies... that&#x27;s the good unlife.",
+  "attack": 6,
+  "health": 6,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 585,
+  "name": "Hover-Goat 3000",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Science",
+   "Pet"
+  ],
+  "text": "<b>Amphibious</b><br><b>When played:</b> Another Zombie gets <span class=\"st\">+2 Strength</span>/<span class=\"st\">+2 Health</span>.<br><b>When hurt:</b> <b>Bounce</b> this Goat.",
+  "flavor": "The future is Hovering. The future is Radical. The future is Goat.",
+  "attack": 1,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 586,
+  "name": "Bad Moon Rising",
+  "faction": "Zombies",
+  "classes": [
+   "Brainy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 7,
+  "tribes": [],
+  "text": "Transform all Zombies into random Zombies that cost <span class=\"st\">5 Brains</span> or more.",
+  "flavor": "Sometimes a full moon turns bad dreams into horrible nightmares.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 587,
+  "name": "Imp-Throwing Imp",
+  "faction": "Zombies",
+  "classes": [
+   "Sneaky"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 2,
+  "tribes": [
+   "Imp"
+  ],
+  "text": "<b>When hurt:</b> Make a random Imp that costs <span class=\"st\">2 Brains</span> or less in a random lane.",
+  "flavor": "But where is the Imp-Throwing-Imp-Throwing-Imp?? We have to go deeper...",
+  "attack": 1,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 588,
+  "name": "Forget-Me-Nuts",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Flower",
+   "Nut"
+  ],
+  "text": "Zombie Tricks cost <span class=\"st\">1 Brains</span> more.",
+  "flavor": "I&#x27;d forget my own flower if it wasn&#x27;t stuck to my head. Wait, what were we talking about?",
+  "attack": 2,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 589,
+  "name": "Atomic Bombegranate",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "<b>When destroyed:</b> Make <b>Seedlings</b> here and next door.",
+  "flavor": "Remember: Never ever EVER split a fruit. Oh, hold on, actually fruits are ok, just never split an atom.",
+  "attack": 5,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 591,
+  "name": "Go-Nuts",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Flower",
+   "Nut"
+  ],
+  "text": "<b>Team-Up</b><br>When you play a <b>Team-Up</b> Plant, all <b>Team-Up</b> Plants get <span class=\"st\">+1 Strength</span>.",
+  "flavor": "GROW-Nuts! THROW-Nuts! When we get big we GO-Nuts! Goooooooo PLANTS!",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 637,
+  "name": "Transfiguration",
+  "faction": "Plants",
+  "classes": [
+   "Kabloom"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Leafy",
+   "Fruit"
+  ],
+  "text": "<b>End of turn:</b> This transforms into a random Plant that costs 1 more.<br>It keeps this ability.",
+  "flavor": "By Heisenberg&#x27;s Uncertainty Principle, if you look at a Plant too closely, you actually change what that Plant is...",
+  "attack": 4,
+  "health": 7,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 638,
+  "name": "Witch Hazel",
+  "faction": "Plants",
+  "classes": [
+   "Smarty"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Flower"
+  ],
+  "text": "<b>End of turn:</b> Destroy a random Zombie and make a <span class=\"st\">1 Strength</span>/<span class=\"st\">1 Health</span> Puff-Shroom with <b>Team-Up</b> there.",
+  "flavor": "Zombies are always trying to build a bridge out of her.",
+  "attack": 0,
+  "health": 3,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 639,
+  "name": "Ketchup Mechanic",
+  "faction": "Plants",
+  "classes": [
+   "Solar"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 3,
+  "tribes": [
+   "Fruit"
+  ],
+  "text": "<b>When played:</b> For each Zombie, this gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> and Heal the Plant Hero for 1.",
+  "flavor": "Catchup mechanics help you get back in a game when you&#x27;re behind. Ketchup Mechanics fix your fruit.",
+  "attack": 1,
+  "health": 1,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 640,
+  "name": "Fraidy Cat",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 1,
+  "tribes": [
+   "Pet"
+  ],
+  "text": "When a Plant Trick is played, this gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> and moves to a random lane.",
+  "flavor": "What&#x27;s a black cat&#x27;s favorite color? Purrrrr-ple.",
+  "attack": 2,
+  "health": 2,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 641,
+  "name": "Exploding Fruitcake",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 2,
+  "tribes": [
+   "Gourmet",
+   "Party"
+  ],
+  "text": "Do 5 damage to a Plant. The Plant player <b>Conjures</b> a Fruit.",
+  "flavor": "Once you get past all the dynamite and bombs, fruitcakes actually contain at least 5% Fruit.",
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 642,
+  "name": "Sneezing Zombie",
+  "faction": "Zombies",
+  "classes": [
+   "Beastly"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 4,
+  "tribes": [
+   "Party"
+  ],
+  "text": "Plants and the Plant Hero can&#x27;t be healed.<br><b>When played:</b> All Plants get <span class=\"st\">-1 Strength</span>/<span class=\"st\">-1 Health</span>.",
+  "flavor": "Flowers give her awful allergies and sickening sneezes. Is that why she wears one on her head?",
+  "attack": 2,
+  "health": 4,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 643,
+  "name": "Unexpected Gifts",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 3,
+  "tribes": [
+   "Party"
+  ],
+  "text": "<b>Conjure</b> three Super-Rare cards. Then the Plant player <b>Conjures</b> a Super-Rare card.",
+  "flavor": "For the 4th day of Feastivus, my true love gave to me: 1 Fire Rooster, 1 Sneezing Zombie, 1 Bad Moon Rising, and a partridge in a Pear Tree!",
+  "group": "Changed cards",
+  "was": {
+   "text": "<b>Conjure</b> three Event cards. Then the Plant player <b>Conjures</b> an Event card.",
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 688,
+  "name": "Frankentuar",
+  "faction": "Zombies",
+  "classes": [
+   "Crazy"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Fighter",
+  "cost": 5,
+  "tribes": [
+   "Gargantuar",
+   "Monster"
+  ],
+  "text": "<b>Splash Damage 2</b> This gets <span class=\"st\">+1 Strength</span>/<span class=\"st\">+1 Health</span> when a Zombie is destroyed.",
+  "flavor": "IT&#x27;S ALIVE! IT&#x27;S ALI-I-I-IVE! Ok, strictly speaking, it&#x27;s not alive.",
+  "attack": 5,
+  "health": 7,
+  "group": "Changed cards",
+  "was": {
+   "rarity": "Event"
+  }
+ },
+ {
+  "id": 315,
+  "name": "Doom-Shroom",
+  "faction": "Plants",
+  "classes": [
+   "Guardian"
+  ],
+  "rarity": "Super-Rare",
+  "type": "Trick",
+  "cost": 5,
+  "tribes": [
+   "Mushroom"
+  ],
+  "text": "Destroy all Plants and Zombies with <span class=\"st\">4 Strength</span> or more. <b>Conjure</b> a Mushroom.",
+  "flavor": "I could destroy everything you hold dear. It wouldn&#x27;t be hard.",
+  "group": "Changed cards",
+  "was": {
+   "text": "Destroy all Plants and Zombies with <span class=\"st\">4 Strength</span> or more.<br>Draw a Mushroom card."
   }
  }
 ]
